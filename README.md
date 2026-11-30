@@ -565,6 +565,18 @@ Nexa TG Drive is free, with no ads — and it always will be. If it helps you, a
 
 Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md).
 
+## More from Nexa
+
+<table align="center">
+  <tr>
+    <td align="center" colspan="2"><a href="https://nexahubapps.pages.dev/"><img src="assets/nexa-hub.png" width="96" alt="Nexa Hub logo"></a><br><b><a href="https://nexahubapps.pages.dev/">Nexa Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexahubapps.pages.dev/">nexahubapps.pages.dev</a></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="220"><a href="https://nexatube.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="64" alt="NexaTube logo"></a><br><b><a href="https://nexatube.pages.dev/">NexaTube</a></b><br><sub>YouTube &amp; YouTube Music, with no ads</sub></td>
+    <td align="center" width="220"><a href="https://nexabrowser.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-browser/main/assets/logo.png" width="64" alt="Nexa Browser logo"></a><br><b><a href="https://nexabrowser.pages.dev/">Nexa Browser</a></b><br><sub>A fast, private Chromium browser</sub></td>
+  </tr>
+</table>
+
 <br>
 
 <table align="center">
