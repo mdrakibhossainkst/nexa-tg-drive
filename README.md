@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nexatgdrive.pages.dev/"><img src="https://img.shields.io/github/v/release/mdrakibhossainkst/nexa-tg-drive?style=flat-square&label=Latest&color=3B6BFF&labelColor=060B1F" alt="Latest version"></a>
+  <a href="https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest"><img src="https://img.shields.io/github/v/release/mdrakibhossainkst/nexa-tg-drive?style=flat-square&label=Latest&color=3B6BFF&labelColor=060B1F" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20Android%20%C2%B7%20iPhone-3B6BFF?style=flat-square&labelColor=060B1F" alt="Windows, macOS, Linux, Android and iPhone">
   <img src="https://img.shields.io/badge/Ads-None-3B6BFF?style=flat-square&labelColor=060B1F" alt="No ads">
   <a href="https://nexatgdrive.pages.dev/"><img src="https://img.shields.io/badge/Website-nexatgdrive.pages.dev-3B6BFF?style=flat-square&labelColor=060B1F" alt="Website"></a>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://nexatgdrive.pages.dev/">Website</a> &nbsp;·&nbsp;
-  <a href="https://nexatgdrive.pages.dev/">Download</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest">Download</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#get-started">Get started</a> &nbsp;·&nbsp;
@@ -24,15 +24,15 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v107/drive-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — drive with folders and thumbnails, dark theme">
+  <img src="assets/readme/screenshots/v1014/home-aurora-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home, Aurora Frost glass, dark">
   &nbsp;
-  <img src="assets/readme/screenshots/v107/drive-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — recent files, dark theme">
+  <img src="assets/readme/screenshots/v1014/home-aurora-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home, Aurora Frost glass, dark">
 </p>
 <p align="center"><sub>Desktop &nbsp;·&nbsp; Phone</sub></p>
 
 <br>
 
-**Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages is your home, every channel is a folder, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
+**Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
 <table>
   <tr>
@@ -48,35 +48,47 @@
 <table>
   <tr>
     <td width="33%" valign="top"><b>1&nbsp;&nbsp;Connect</b><br><sub>Sign in with your own Telegram account. Nothing to rent, no new cloud account.</sub></td>
-    <td width="33%" valign="top"><b>2&nbsp;&nbsp;Organise</b><br><sub>Saved Messages becomes home. Each private channel becomes a folder.</sub></td>
+    <td width="33%" valign="top"><b>2&nbsp;&nbsp;Organise</b><br><sub>Saved Messages and each private channel become folders — nothing opens by itself.</sub></td>
     <td width="33%" valign="top"><b>3&nbsp;&nbsp;Store and stream</b><br><sub>Upload, preview and stream from any device signed in to the same account.</sub></td>
   </tr>
 </table>
 
 ## Screenshots
 
-The same layout on every screen, in dark and light.
+One layout on every screen, in dark and light — with three glass styles to choose from.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v107/drive-light-desktop.svg" width="600" alt="Drive in the light theme on a laptop">
+  <img src="assets/readme/screenshots/v1014/home-aurora-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v107/drive-light-phone.svg" width="197" alt="Drive in the light theme on a phone">
+  <img src="assets/readme/screenshots/v1014/home-aurora-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
 </p>
-<p align="center"><sub>Light theme</sub></p>
+<p align="center"><sub>A · Aurora Frost (default) — light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v107/transfers-dark-desktop.svg" width="600" alt="Transfers panel with uploads and downloads in progress on a laptop">
+  <img src="assets/readme/screenshots/v1014/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v107/transfers-dark-phone.svg" width="197" alt="Transfers page on a phone">
+  <img src="assets/readme/screenshots/v1014/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
 </p>
-<p align="center"><sub>Transfers — pause, resume and live progress</sub></p>
+<p align="center"><sub>B · Crystal Edge — give every folder its own colour and icon</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v107/settings-dark-desktop.svg" width="600" alt="Settings window on a laptop">
+  <img src="assets/readme/screenshots/v1014/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v107/settings-dark-phone.svg" width="197" alt="Settings page on a phone">
+  <img src="assets/readme/screenshots/v1014/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
 </p>
-<p align="center"><sub>Settings</sub></p>
+<p align="center"><sub>C · Liquid Glass — light</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v1014/glass-style-dark-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, dark, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1014/glass-style-dark-phone.svg" width="197" alt="Glass style choice in Settings on a phone, dark">
+</p>
+<p align="center">
+  <img src="assets/readme/screenshots/v1014/glass-style-light-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, light, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1014/glass-style-light-phone.svg" width="197" alt="Glass style choice in Settings on a phone, light">
+</p>
+<p align="center"><sub>Settings › Theme — pick Aurora Frost, Crystal Edge or Liquid Glass</sub></p>
 
 ## Features
 
@@ -87,9 +99,11 @@ Everything below is built into the app — free, for every user.
     <td width="50%" valign="top">
       <img src="assets/readme/icons/drive.svg" width="36" alt=""><br>
       <b>Drive and files</b><br>
-      <sub>Saved Messages is home. Every channel is a folder.</sub>
+      <sub>All your folders on one home screen. Every channel is a folder.</sub>
       <ul>
         <li>Create, rename and delete folders</li>
+        <li>Give each folder its own colour and icon</li>
+        <li>Files bigger than 2 GB — uploaded in parts, joined back automatically</li>
         <li>Grid and list views, sorting and filters</li>
         <li>Drag-and-drop upload, upload from a URL</li>
         <li>Move files between folders, multi-select actions</li>
@@ -113,40 +127,14 @@ Everything below is built into the app — free, for every user.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/readme/icons/drive.svg" width="36" alt=""><br>
-      <b>Nexa Drive</b><br>
-      <sub>Computers: your Telegram files as a real drive.</sub>
-      <ul>
-        <li>Shows up in This PC, Finder or your file manager</li>
-        <li>Open and save files from any app, directly</li>
-        <li>Windows: the free WinFsp driver is installed with Nexa</li>
-        <li>Mac: ready to use · Linux: needs FUSE once</li>
-        <li>Turn it on or off in <i>Settings › Nexa Drive</i></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/readme/icons/network.svg" width="36" alt=""><br>
-      <b>Runs in the background</b><br>
-      <sub>Computers: always there, never in the way.</sub>
-      <ul>
-        <li>Starts with your computer</li>
-        <li>A small icon in the tray / menu bar</li>
-        <li>Closing the window keeps Nexa running</li>
-        <li>Tray / menu-bar icon › Quit stops it</li>
-        <li>Windows: right-click any file › <b>Send to Nexa</b></li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <img src="assets/readme/icons/stream.svg" width="36" alt=""><br>
       <b>Preview and streaming</b><br>
       <sub>Open files without waiting for the download.</sub>
       <ul>
         <li>Stream video and audio straight from Telegram</li>
+        <li>Music player with a playlist; keeps playing with the phone locked</li>
         <li>Resume where you stopped, with “Continue watching”</li>
         <li>Image viewer and PDF viewer</li>
-        <li>Word, Excel, CSV and TXT previews</li>
         <li>Browse ZIP and 7z archives</li>
         <li>A clear card for file types that can’t be previewed</li>
       </ul>
@@ -173,8 +161,8 @@ Everything below is built into the app — free, for every user.
         <li>Search, Timeline and Slideshow</li>
         <li>Collections and tags</li>
         <li>Offline packs to keep files on the device</li>
-        <li>Recently removed — undo a delete for a set number of days</li>
-        <li>Cleanup, Storage and Activity views</li>
+        <li>Recycle Bin — deleted files are kept for 30 days and can be restored</li>
+        <li>Cleanup, Storage overview and Activity views</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -186,7 +174,10 @@ Everything below is built into the app — free, for every user.
         <li>Recovery bundle and recovery drill</li>
         <li>Auto-lock for the encryption vault</li>
         <li>Encrypted settings sync through your own Telegram</li>
-        <li>Android: fingerprint app lock and screen-capture block</li>
+        <li>Password-locked folders — encrypted on your device, unreadable even in the Telegram app</li>
+        <li>App lock on every device: Windows Hello, Touch ID / Face ID, fingerprint or PIN</li>
+        <li>Unlock the vault with biometrics or a PIN</li>
+        <li>Android: screen-capture block</li>
       </ul>
     </td>
   </tr>
@@ -196,7 +187,9 @@ Everything below is built into the app — free, for every user.
       <b>Folder Sync</b><br>
       <sub>Keep a local folder and a drive folder in step.</sub>
       <ul>
-        <li>Backup, download or two-way sync</li>
+        <li>Backup, download or two-way sync — on computers and phones</li>
+        <li>Keeps every sub-folder; pick a single folder or a whole drive</li>
+        <li>Optional: free up space once files are safely uploaded</li>
         <li>Plan preview before anything changes</li>
         <li>Watches the folder for changes while the app runs</li>
         <li>Clear conflict handling</li>
@@ -210,9 +203,6 @@ Everything below is built into the app — free, for every user.
         <li>Internet share links — open from anywhere while Nexa is running</li>
         <li>Choose how long a link stays active; it switches off by itself</li>
         <li>Optional password and download counter</li>
-        <li>A QR code next to every link</li>
-        <li>The bell tells you when a link is opened</li>
-        <li>Works for files in private groups too</li>
         <li>Local REST API with your own key</li>
         <li>WebDAV access (read-only by default)</li>
         <li>Local stream links for media players</li>
@@ -227,7 +217,7 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>SOCKS5 and HTTP proxy, with a connection test</li>
         <li>VPN-friendly mode</li>
-        <li>Bandwidth schedule and weekly data quota</li>
+        <li>Bandwidth schedule — no data quota, storage is unlimited</li>
         <li>Live connection status and latency</li>
       </ul>
     </td>
@@ -251,7 +241,6 @@ Everything below is built into the app — free, for every user.
       <sub>New versions arrive inside the app.</sub>
       <ul>
         <li>Update pop-up when a new release is out</li>
-        <li><i>Settings › Check for update</i> shows an Update button</li>
         <li>Desktop: one click to download, install and restart</li>
         <li>Android: downloads and opens the installer by itself</li>
         <li>“What’s New” shows the real release notes</li>
@@ -259,12 +248,9 @@ Everything below is built into the app — free, for every user.
     </td>
     <td width="50%" valign="top">
       <img src="assets/readme/icons/android.svg" width="36" alt=""><br>
-      <b>Made for phones</b><br>
-      <sub>Real phone apps, not a squeezed desktop.</sub>
+      <b>Made for Android</b><br>
+      <sub>A real phone app, not a squeezed desktop.</sub>
       <ul>
-        <li>Photo and video backup — off until you turn it on</li>
-        <li>You pick the albums; new items sync when online</li>
-        <li>Android: home-screen widget for one-tap upload</li>
         <li>Downloads saved to <code>Download/Nexa TG Drive</code></li>
         <li>Send files to Nexa from the share sheet</li>
         <li>Transfers keep running in the background</li>
@@ -277,7 +263,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>Dark and light themes with the same layout on desktop and phone, plus a Performance Mode for slower devices. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>Three glass styles — Aurora Frost (default), Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Theme, with the same layout on desktop and phone, plus a Performance Mode for slower devices. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
@@ -285,8 +271,6 @@ Everything below is built into the app — free, for every user.
 ### Languages
 
 The interface comes in **18 languages**. Pick one in *Settings › General › Language*; Arabic, Urdu and Persian use a right-to-left layout.
-
-Need help? *Settings › Report a problem* sends the details for you, and *Settings › Support the developer* is there if you want to give back.
 
 | | | |
 | :-- | :-- | :-- |
@@ -311,27 +295,16 @@ Need help? *Settings › Report a problem* sends the details for you, and *Setti
 
 ## Download
 
-Get it from the official website **[nexatgdrive.pages.dev](https://nexatgdrive.pages.dev/)** — it detects your device and downloads the right file.
+Get it from the official website **[nexatgdrive.pages.dev](https://nexatgdrive.pages.dev/)** — it detects your device and downloads the right file. Or pick a file from the latest **[Release](https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest)**.
 
 | Platform | File |
 | :-- | :-- |
 | macOS — Apple Silicon | `…_arm64.dmg` |
 | macOS — Intel | `…_Intel.dmg` |
-| Windows 10 / 11 (64-bit) | `…_x64-setup.exe` · `…_x64_en-US.msi` |
+| Windows | `…_x64-setup.exe` |
 | Linux | `.AppImage` · `.deb` · `.rpm` |
 | Android | `…_android.apk` |
 | iPhone (iOS 15+) | `…_iOS.ipa` — install with TrollStore, SideStore or Sideloadly, see [iPhone](#iphone-ios-15) |
-
-## System requirements
-
-| Platform | Requirement |
-| :-- | :-- |
-| Windows | Windows 10 or Windows 11, 64-bit (setup .exe or .msi). Windows 7, 8, 8.1 and 32-bit Windows are not supported. |
-| macOS | Apple Silicon (all M-series chips) or Intel; pick the matching .dmg. |
-| Linux | 64-bit (x86_64): AppImage, .deb or .rpm. Nexa Drive needs FUSE once. |
-| Android | Android 7.0 or newer. |
-| iPhone | iOS 15 or newer (installed with TrollStore, SideStore or Sideloadly). |
-| All | Your own Telegram account and a free API ID and API Hash from my.telegram.org. |
 
 ## Get started
 
@@ -372,7 +345,7 @@ For iOS 15.0 – 16.6.1, 16.7 RC (20H18) and 17.0 ([official list](https://githu
 Betas have their own rows on ios.cfw.guide, and iPads with an A8 chip use TrollInstallerMDC / TrollMisaka. Get TrollStore only from [opa334/TrollStore](https://github.com/opa334/TrollStore) — sites that offer it for any other iOS version are fake.
 
 1. Install TrollStore with the installer from your row.
-2. On the iPhone, tap **Download for iPhone** on [nexatgdrive.pages.dev](https://nexatgdrive.pages.dev/) to get `…_iOS.ipa`.
+2. On the iPhone, download `…_iOS.ipa` from the latest [Release](https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest) (or tap **Download for iPhone** on [nexatgdrive.pages.dev](https://nexatgdrive.pages.dev/)).
 3. Open the file in TrollStore (share sheet › **TrollStore**, or **+** inside TrollStore) and tap **Install**.
 4. **Updates:** when Nexa shows a new version, download the new `.ipa` and install it the same way. Your sign-in stays.
 
@@ -406,7 +379,7 @@ Works on any iOS 15+, and is the best free way on iOS versions TrollStore doesn�
    https://nexatgdrive.pages.dev/sidestore.json
    ```
    Then install **Nexa TG Drive** from it.
-   Or tap **Download for iPhone** on [nexatgdrive.pages.dev](https://nexatgdrive.pages.dev/) and open the `…_iOS.ipa` with SideStore (*My Apps › +*).
+   Or download `…_iOS.ipa` from the latest [Release](https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest) and open it with SideStore (*My Apps › +*).
 
 </details>
 
@@ -462,19 +435,13 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 | Feature | Windows | macOS | Linux | Android | iPhone |
 | :-- | :-: | :-: | :-: | :-: | :-: |
 | Drive, transfers, preview and streaming | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Word, Excel, CSV and TXT previews | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Thumbnails and format tiles | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Library, collections, tags | ✓ | ✓ | ✓ | ✓ | ✓ |
 | File encryption | ✓ | ✓ | ✓ | ✓ | ✓ |
 | QR and phone sign-in, 2FA | ✓ | ✓ | ✓ | ✓ | ✓ |
 | In-app updates | ✓ | ✓ | ✓ <sub>AppImage</sub> | ✓ | ✓ <sub>update pop-up; installs via TrollStore / SideStore</sub> |
-| Nexa Drive (files as a computer drive) | ✓ | ✓ | ✓ | — | — |
-| Starts with the computer, tray / menu-bar icon | ✓ | ✓ | ✓ | — | — |
 | Folder Sync with live watcher | ✓ | ✓ | ✓ | — | — |
-| Right-click “Send to Nexa” | ✓ | — | — | — | — |
-| Photo and video backup (opt-in) | — | — | — | ✓ | ✓ |
-| Home-screen widget | — | — | — | ✓ | — |
-| Internet share links with QR code, REST API, WebDAV | ✓ | ✓ | ✓ | ✓ | ✓ <sub>while open</sub> |
+| Internet share links, REST API, WebDAV | ✓ | ✓ | ✓ | ✓ | ✓ <sub>while open</sub> |
 | Tray icon and desktop notifications | ✓ | ✓ | ✓ | — | — |
 | Fingerprint lock, screen-capture block | — | — | — | ✓ | — |
 | Share-sheet upload, background transfers | — | — | — | ✓ | — |
@@ -489,7 +456,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 
 <details>
 <summary><b>Where are my files stored?</b></summary>
-<br>In your own Telegram account — in Saved Messages and in private channels the app creates for you. You can still see them in any Telegram app.
+<br>In your own Telegram account — in Saved Messages and in private channels the app creates for you. You can still see them in any Telegram app — except files in password-locked folders, which are encrypted on your device first.
 </details>
 
 <details>
@@ -510,31 +477,6 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 <details>
 <summary><b>Why isn’t the iPhone app on the App Store?</b></summary>
 <br>Publishing there needs a paid Apple developer account. Instead, you install it for free — with TrollStore on iOS 15.0 – 16.6.1, 16.7 RC and 17.0, otherwise with SideStore or Sideloadly and your own Apple ID — see <a href="#iphone-ios-15">iPhone</a>.
-</details>
-
-<details>
-<summary><b>Which Windows versions are supported?</b></summary>
-<br>Windows 10 and Windows 11, 64-bit. Windows 7, 8, 8.1 and 32-bit Windows can’t run Nexa TG Drive — it needs Microsoft WebView2 and a 64-bit system.
-</details>
-
-<details>
-<summary><b>What is Nexa Drive?</b></summary>
-<br>On Windows, Mac and Linux your Nexa files appear as a drive (This PC, Finder or your file manager). Any app can open files from it and save files into it directly. On Windows the free WinFsp driver is installed together with Nexa — allow the one Windows prompt during setup. Turn it on or off in <i>Settings › Nexa Drive</i>.
-</details>
-
-<details>
-<summary><b>Why does Nexa keep running after I close it?</b></summary>
-<br>On computers Nexa starts with your computer and stays as a small icon in the tray / menu bar, so the drive, sync and share links keep working. Click the icon to open the window; use the icon › Quit to stop it completely.
-</details>
-
-<details>
-<summary><b>Does the phone back up my photos?</b></summary>
-<br>Only if you turn it on. Photo and video backup is off by default; in <i>Settings › Camera backup</i> you choose the albums, and new items go to your own Telegram when you are online. On iPhone it runs while the app is open and shortly after.
-</details>
-
-<details>
-<summary><b>Android warns me when I install it.</b></summary>
-<br>Apps installed from outside the Play Store are checked by Google Play Protect. Nexa TG Drive is signed with the same key for every release. Tap <b>Install anyway</b> (or allow the scan) to continue.
 </details>
 
 <details>
@@ -565,25 +507,11 @@ Nexa TG Drive is free, with no ads — and it always will be. If it helps you, a
 
 Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md).
 
-## More from Nexa
-
-<table align="center">
-  <tr>
-    <td align="center" colspan="2"><a href="https://nexahubapps.pages.dev/"><img src="assets/nexa-hub.png" width="96" alt="Nexa Hub logo"></a><br><b><a href="https://nexahubapps.pages.dev/">Nexa Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexahubapps.pages.dev/">nexahubapps.pages.dev</a></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="220"><a href="https://nexatube.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="64" alt="NexaTube logo"></a><br><b><a href="https://nexatube.pages.dev/">NexaTube</a></b><br><sub>YouTube &amp; YouTube Music, with no ads</sub></td>
-    <td align="center" width="220"><a href="https://nexabrowser.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-browser/main/assets/logo.png" width="64" alt="Nexa Browser logo"></a><br><b><a href="https://nexabrowser.pages.dev/">Nexa Browser</a></b><br><sub>A fast, private Chromium browser</sub></td>
-  </tr>
-</table>
-
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="220"><img src="assets/readme/nexa-icon.svg" width="80" alt="Nexa TG Drive logo"><br><b>Nexa TG Drive</b></td>
-    <td align="center" width="220"><img src="assets/readme/developer.png" width="80" alt="Md. Rakib Hossain"><br><sub>Developed by</sub><br><b>Md. Rakib Hossain</b></td>
-  </tr>
-</table>
-
-<p align="center"><sub>© 2026 Md. Rakib Hossain. All rights reserved. · <a href="LICENSE">License</a> · <a href="https://nexatgdrive.pages.dev/">Website</a></sub></p>
+<p align="center">
+  <img src="assets/readme/nexa-icon.svg" width="64" alt="Nexa TG Drive icon"><br>
+  <b>Nexa TG Drive</b><br>
+  <sub>Developed by Md. Rakib Hossain</sub><br>
+  <sub>© 2026 Md. Rakib Hossain · All rights reserved · <a href="LICENSE">License</a> · <a href="https://nexatgdrive.pages.dev/">Website</a></sub>
+</p>
