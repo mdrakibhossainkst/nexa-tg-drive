@@ -24,9 +24,9 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/home-aurora-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home, Aurora Frost glass, dark">
+  <img src="assets/readme/screenshots/v1015/home-rail-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home, slim icon rail, dark">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/home-aurora-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home, Aurora Frost glass, dark">
+  <img src="assets/readme/screenshots/v1015/home-rail-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home, dark">
 </p>
 <p align="center"><sub>Desktop &nbsp;·&nbsp; Phone</sub></p>
 
@@ -58,37 +58,65 @@
 One layout on every screen, in dark and light — with three glass styles to choose from.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/home-aurora-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
+  <img src="assets/readme/screenshots/v1015/home-rail-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/home-aurora-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
+  <img src="assets/readme/screenshots/v1015/home-rail-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
 </p>
 <p align="center"><sub>A · Aurora Frost (default) — light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
+  <img src="assets/readme/screenshots/v1015/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
+  <img src="assets/readme/screenshots/v1015/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
 </p>
 <p align="center"><sub>B · Crystal Edge — give every folder its own colour and icon</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
+  <img src="assets/readme/screenshots/v1015/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
+  <img src="assets/readme/screenshots/v1015/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
 </p>
 <p align="center"><sub>C · Liquid Glass — light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/glass-style-dark-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, dark, on a laptop">
+  <img src="assets/readme/screenshots/v1015/glass-style-dark-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/glass-style-dark-phone.svg" width="197" alt="Glass style choice in Settings on a phone, dark">
+  <img src="assets/readme/screenshots/v1015/glass-style-dark-phone.svg" width="197" alt="Glass style choice in Settings on a phone, dark">
 </p>
 <p align="center">
-  <img src="assets/readme/screenshots/v1014/glass-style-light-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, light, on a laptop">
+  <img src="assets/readme/screenshots/v1015/glass-style-light-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v1014/glass-style-light-phone.svg" width="197" alt="Glass style choice in Settings on a phone, light">
+  <img src="assets/readme/screenshots/v1015/glass-style-light-phone.svg" width="197" alt="Glass style choice in Settings on a phone, light">
 </p>
 <p align="center"><sub>Settings › Theme — pick Aurora Frost, Crystal Edge or Liquid Glass</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v1015/subfolder-dark-desktop.svg" width="600" alt="Sub-folders inside Saved Messages, the same size as file tiles, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1015/subfolder-dark-phone.svg" width="197" alt="Sub-folders inside a folder on a phone">
+</p>
+<p align="center"><sub>Sub-folders — the same size as files, with their own colour and icon</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v1015/selection-dark-desktop.svg" width="600" alt="Three files selected with the pinned action bar at the top, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1015/selection-dark-phone.svg" width="197" alt="Three files selected with the pinned action bar at the top, on a phone">
+</p>
+<p align="center"><sub>Multi-select — the action bar stays pinned at the top while you scroll</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v1015/updates-dark-desktop.svg" width="600" alt="Settings › General › Updates with automatic updates, check interval and last checked, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1015/updates-dark-phone.svg" width="197" alt="Settings › Updates with automatic updates on a phone">
+</p>
+<p align="center"><sub>Automatic updates — checks by itself, installs by itself on desktop</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v1015/favorites-dark-desktop.svg" width="600" alt="Starred files in the Favorites view, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v1015/favorites-dark-phone.svg" width="197" alt="Starred files in the Favorites view, on a phone">
+</p>
+<p align="center"><sub>Favorites — star anything, find it on Home</sub></p>
 
 ## Features
 
@@ -103,10 +131,17 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>Create, rename and delete folders</li>
         <li>Give each folder its own colour and icon</li>
-        <li>Files bigger than 2 GB — uploaded in parts, joined back automatically</li>
+        <li>Sub-folders inside any folder — the same size as files, with their own colour and icon, in grid and list views</li>
+        <li>Create a sub-folder inside any folder; Back and Forward buttons, Backspace to go back (desktop)</li>
+        <li>Star files and folders — they show in Favorites on Home</li>
+        <li>Smart folders: Photos, Videos and Documents, built on their own</li>
+        <li>Files bigger than 2 GB — uploaded in parts, joined back automatically, and shown as one file</li>
         <li>Grid and list views, sorting and filters</li>
-        <li>Drag-and-drop upload, upload from a URL</li>
+        <li>Drag-and-drop upload, upload from a URL — drop files straight onto a folder tile (desktop)</li>
         <li>Move files between folders, multi-select actions</li>
+        <li>Multi-select with a pinned action bar — Move, Copy, Download, Share, Star, New sub-folder, Delete</li>
+        <li>Uploading a file with the same name keeps the old file; the new one gets (2), (3)… in its name</li>
+        <li>Duplicate uploads are warned about and skipped</li>
         <li>Download single files or whole folders</li>
         <li>Fast local search across your drive</li>
       </ul>
@@ -132,7 +167,9 @@ Everything below is built into the app — free, for every user.
       <sub>Open files without waiting for the download.</sub>
       <ul>
         <li>Stream video and audio straight from Telegram</li>
-        <li>Music player with a playlist; keeps playing with the phone locked</li>
+        <li>Video speed 0.5×–2×</li>
+        <li>Music player with a queue, Repeat and Shuffle; keeps playing with the phone locked</li>
+        <li>Files in a locked folder preview inside the app once it is unlocked — nothing goes to the gallery until you tap Download</li>
         <li>Resume where you stopped, with “Continue watching”</li>
         <li>Image viewer and PDF viewer</li>
         <li>Browse ZIP and 7z archives</li>
@@ -160,9 +197,10 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>Search, Timeline and Slideshow</li>
         <li>Collections and tags</li>
+        <li>Favorites and Smart folders (Photos, Videos, Documents) on Home</li>
         <li>Offline packs to keep files on the device</li>
-        <li>Recycle Bin — deleted files are kept for 30 days and can be restored</li>
-        <li>Cleanup, Storage overview and Activity views</li>
+        <li>Recycle Bin — choose to keep deleted files for 7, 15 or 30 days, and restore them</li>
+        <li>Cleanup, Storage overview with a largest-files list, and Activity views</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -175,7 +213,7 @@ Everything below is built into the app — free, for every user.
         <li>Auto-lock for the encryption vault</li>
         <li>Encrypted settings sync through your own Telegram</li>
         <li>Password-locked folders — encrypted on your device, unreadable even in the Telegram app</li>
-        <li>App lock on every device: Windows Hello, Touch ID / Face ID, fingerprint or PIN</li>
+        <li>3 wrong passwords on a locked folder locks it for 2 minutes</li>
         <li>Unlock the vault with biometrics or a PIN</li>
         <li>Android: screen-capture block</li>
       </ul>
@@ -187,9 +225,11 @@ Everything below is built into the app — free, for every user.
       <b>Folder Sync</b><br>
       <sub>Keep a local folder and a drive folder in step.</sub>
       <ul>
+        <li>One-way upload — deleting a file or folder on your device never deletes it from the drive</li>
         <li>Backup, download or two-way sync — on computers and phones</li>
         <li>Keeps every sub-folder; pick a single folder or a whole drive</li>
         <li>Optional: free up space once files are safely uploaded</li>
+        <li>Per-folder status (synced, pending, needs review) with Pause and Resume</li>
         <li>Plan preview before anything changes</li>
         <li>Watches the folder for changes while the app runs</li>
         <li>Clear conflict handling</li>
@@ -202,6 +242,7 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>Internet share links — open from anywhere while Nexa is running</li>
         <li>Choose how long a link stays active; it switches off by itself</li>
+        <li>Link stats: how many times it was opened, expiry countdown, revoke any time</li>
         <li>Optional password and download counter</li>
         <li>Local REST API with your own key</li>
         <li>WebDAV access (read-only by default)</li>
@@ -240,9 +281,11 @@ Everything below is built into the app — free, for every user.
       <b>Always up to date</b><br>
       <sub>New versions arrive inside the app.</sub>
       <ul>
+        <li>Checks for updates by itself, every 1, 6, 12 or 24 hours — your choice in Settings</li>
+        <li>Desktop: installs a new version by itself and restarts</li>
+        <li>Android: downloads the update in the background, one tap installs it</li>
+        <li>iPhone: the update pop-up opens SideStore</li>
         <li>Update pop-up when a new release is out</li>
-        <li>Desktop: one click to download, install and restart</li>
-        <li>Android: downloads and opens the installer by itself</li>
         <li>“What’s New” shows the real release notes</li>
       </ul>
     </td>
@@ -253,6 +296,7 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>Downloads saved to <code>Download/Nexa TG Drive</code></li>
         <li>Send files to Nexa from the share sheet</li>
+        <li>Tap the Nexa logo for Recycle Bin, Library, Transfers, Sync and more</li>
         <li>Transfers keep running in the background</li>
         <li>Wi-Fi-only, roaming, charging and battery rules</li>
         <li>Layout that respects the status bar and gesture bar</li>
@@ -263,7 +307,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>Three glass styles — Aurora Frost (default), Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Theme, with the same layout on desktop and phone, plus a Performance Mode for slower devices. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>Three glass styles — Aurora Frost (default), Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Theme, with the same layout on desktop and phone. Desktop has a slim icon rail and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
@@ -439,12 +483,13 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 | Library, collections, tags | ✓ | ✓ | ✓ | ✓ | ✓ |
 | File encryption | ✓ | ✓ | ✓ | ✓ | ✓ |
 | QR and phone sign-in, 2FA | ✓ | ✓ | ✓ | ✓ | ✓ |
-| In-app updates | ✓ | ✓ | ✓ <sub>AppImage</sub> | ✓ | ✓ <sub>update pop-up; installs via TrollStore / SideStore</sub> |
-| Folder Sync with live watcher | ✓ | ✓ | ✓ | — | — |
+| In-app updates | ✓ <sub>installs by itself</sub> | ✓ <sub>installs by itself</sub> | ✓ <sub>AppImage</sub> | ✓ <sub>one tap installs</sub> | ✓ <sub>update pop-up; installs via SideStore</sub> |
+| Folder Sync, keeps sub-folders | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Internet share links, REST API, WebDAV | ✓ | ✓ | ✓ | ✓ | ✓ <sub>while open</sub> |
 | Tray icon and desktop notifications | ✓ | ✓ | ✓ | — | — |
-| Fingerprint lock, screen-capture block | — | — | — | ✓ | — |
+| Password-locked folders | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Share-sheet upload, background transfers | — | — | — | ✓ | — |
+| Screen-capture block | — | — | — | ✓ | — |
 | Apple Silicon and Intel builds | — | ✓ | — | — | — |
 
 ## FAQ
@@ -461,7 +506,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 
 <details>
 <summary><b>Is there a size limit?</b></summary>
-<br>Telegram limits each file (2 GB on a standard account, 4 GB with Telegram Premium). There is no limit on the total number of files.
+<br>Telegram limits each file (2 GB on a standard account, 4 GB with Telegram Premium). There is no limit on the total number of files. A file bigger than the limit is uploaded in parts and joined back automatically — it still appears as one file in the drive, and downloads as one file.
 </details>
 
 <details>
