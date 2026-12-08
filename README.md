@@ -24,11 +24,11 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/home-rail-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home, slim icon rail, dark">
+  <img src="assets/readme/screenshots/v260/nexa-solid-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in Nexa Solid, the default design, dark">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/home-rail-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home, dark">
+  <img src="assets/readme/screenshots/v260/nexa-solid-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in Nexa Solid, the default design, dark">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — Nexa Solid, the default design</sub></p>
 
 <br>
 
@@ -55,111 +55,120 @@
 
 ## Screenshots
 
-One layout on every screen, in dark and light — with three glass styles to choose from.
+One layout on every screen, in dark and light — with four design styles to choose from.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/home-rail-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
+  <img src="assets/readme/screenshots/v260/home-rail-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/home-rail-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
+  <img src="assets/readme/screenshots/v260/home-rail-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
 </p>
-<p align="center"><sub>A · Aurora Frost (default) — light</sub></p>
+<p align="center"><sub>A · Aurora Frost — light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
+  <img src="assets/readme/screenshots/v260/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
+  <img src="assets/readme/screenshots/v260/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
 </p>
 <p align="center"><sub>B · Crystal Edge — give every folder its own colour and icon</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
+  <img src="assets/readme/screenshots/v260/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
+  <img src="assets/readme/screenshots/v260/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
 </p>
 <p align="center"><sub>C · Liquid Glass — light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/glass-style-dark-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, dark, on a laptop">
+  <img src="assets/readme/screenshots/v260/nexa-solid-dark-desktop.svg" width="600" alt="All folders home in Nexa Solid — flat solid brand colours, no gradients, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/glass-style-dark-phone.svg" width="197" alt="Glass style choice in Settings on a phone, dark">
+  <img src="assets/readme/screenshots/v260/nexa-solid-dark-phone.svg" width="197" alt="All folders home in Nexa Solid, dark, on a phone">
 </p>
 <p align="center">
-  <img src="assets/readme/screenshots/v201/glass-style-light-desktop.svg" width="600" alt="Settings › Themes with the three glass styles, light, on a laptop">
+  <img src="assets/readme/screenshots/v260/nexa-solid-light-desktop.svg" width="600" alt="All folders home in Nexa Solid — flat solid brand colours, no gradients, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/glass-style-light-phone.svg" width="197" alt="Glass style choice in Settings on a phone, light">
+  <img src="assets/readme/screenshots/v260/nexa-solid-light-phone.svg" width="197" alt="All folders home in Nexa Solid, light, on a phone">
 </p>
-<p align="center"><sub>Settings › Theme — pick Aurora Frost, Crystal Edge or Liquid Glass</sub></p>
+<p align="center"><sub>D · Nexa Solid (default) — flat solid brand colours, no gradients, no glass</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/thumbs-dark-desktop.svg" width="600" alt="Thumbnails for a PDF, an MP4 video, a PixelLab project and an APK file, on a laptop">
+  <img src="assets/readme/screenshots/v260/design-style-dark-desktop.svg" width="600" alt="Settings › Themes › Design style with the four design styles, dark, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/thumbs-dark-phone.svg" width="197" alt="Thumbnails for a PDF, an MP4 video and a PixelLab project, on a phone">
+  <img src="assets/readme/screenshots/v260/design-style-dark-phone.svg" width="197" alt="Design style choice in Settings on a phone, dark">
 </p>
 <p align="center">
-  <img src="assets/readme/screenshots/v250/thumbs-light-desktop.svg" width="600" alt="Thumbnails for a PDF, an MP4 video, a PixelLab project and an APK file, light, on a laptop">
+  <img src="assets/readme/screenshots/v260/design-style-light-desktop.svg" width="600" alt="Settings › Themes › Design style with the four design styles, light, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/thumbs-light-phone.svg" width="197" alt="Thumbnails for a PDF, an MP4 video and a PixelLab project, light, on a phone">
+  <img src="assets/readme/screenshots/v260/design-style-light-phone.svg" width="197" alt="Design style choice in Settings on a phone, light">
 </p>
-<p align="center"><sub>Thumbnails — PDF first pages, MP4 video frames, PixelLab (.plp) project previews and APK app icons; high-resolution photos show their thumbnails on phones too</sub></p>
+<p align="center"><sub>Settings › Themes › Design style — pick Nexa Solid (default), Aurora Frost, Crystal Edge or Liquid Glass</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/back-dark-phone.svg" width="197" alt="Inside a sub-folder on a phone, dark">
+  <img src="assets/readme/screenshots/v260/thumbs-dark-desktop.svg" width="600" alt="Thumbnails for a big scanned PDF, an MP4 video, a PixelLab project and an APK file, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/back-light-phone.svg" width="197" alt="Inside a sub-folder on a phone, light">
+  <img src="assets/readme/screenshots/v260/thumbs-dark-phone.svg" width="197" alt="Thumbnails for a big scanned PDF, an MP4 video and a PixelLab project, on a phone">
+</p>
+<p align="center">
+  <img src="assets/readme/screenshots/v260/thumbs-light-desktop.svg" width="600" alt="Thumbnails for a big scanned PDF, an MP4 video, a PixelLab project and an APK file, light, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v260/thumbs-light-phone.svg" width="197" alt="Thumbnails for a big scanned PDF, an MP4 video and a PixelLab project, light, on a phone">
+</p>
+<p align="center"><sub>Thumbnails — PDF first pages (big scanned PDFs too, on phones as well), MP4 video frames, PixelLab (.plp) project previews and APK app icons</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v260/back-dark-phone.svg" width="197" alt="Inside a sub-folder on a phone, dark">
+  &nbsp;
+  <img src="assets/readme/screenshots/v260/back-light-phone.svg" width="197" alt="Inside a sub-folder on a phone, light">
 </p>
 <p align="center"><sub>Back on phones — one step to the parent folder, not straight Home</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/upload-folder-dark-desktop.svg" width="600" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a laptop">
+  <img src="assets/readme/screenshots/v260/upload-folder-dark-desktop.svg" width="600" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/upload-folder-dark-phone.svg" width="197" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a phone">
+  <img src="assets/readme/screenshots/v260/upload-folder-dark-phone.svg" width="197" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a phone">
 </p>
 <p align="center"><sub>Upload Folder — always a real folder, never a ZIP; sub-folders stay inside it</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/no-lock-menu-dark-desktop.svg" width="600" alt="Right-click menu of a file with no Lock entry, on a laptop">
+  <img src="assets/readme/screenshots/v260/upload-options-dark-phone.svg" width="197" alt="Inside a folder on a phone — New sub-folder, Upload File, Upload Folder and Remote upload (URL) all shown, dark">
   &nbsp;
-  <img src="assets/readme/screenshots/v250/no-lock-menu-dark-phone.svg" width="197" alt="File action sheet with no Lock entry, on a phone">
+  <img src="assets/readme/screenshots/v260/upload-options-light-phone.svg" width="197" alt="Inside a folder on a phone — all upload options shown, light">
+  &nbsp;
+  <img src="assets/readme/screenshots/v260/upload-options-iphone-dark-phone.svg" width="197" alt="Inside a folder on iPhone — all upload options, plus Upload from Photos">
 </p>
-<p align="center"><sub>No more locking files after upload — encrypt them when you upload instead; folders locked earlier still unlock</sub></p>
+<p align="center"><sub>Inside any folder or sub-folder on phones, every upload option is there — New sub-folder, Upload File, Upload Folder and Remote upload (URL); on iPhone, Upload from Photos too</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v250/settings-general-dark-desktop.svg" width="600" alt="Settings › General on a laptop — no ZIP switch">
+  <img src="assets/readme/screenshots/v260/subfolder-dark-desktop.svg" width="600" alt="Sub-folders inside Saved Messages, the same size and shape as home folders, on a laptop">
+  &nbsp;
+  <img src="assets/readme/screenshots/v260/subfolder-dark-phone.svg" width="197" alt="Sub-folders inside a folder on a phone">
 </p>
-<p align="center"><sub>Settings › General — the ZIP-folders switch is gone</sub></p>
+<p align="center"><sub>Sub-folders — the same size and shape as home folders, with their own colour and icon; every upload option sits right inside the folder view</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/subfolder-dark-desktop.svg" width="600" alt="Sub-folders inside Saved Messages, the same size and shape as home folders, on a laptop">
+  <img src="assets/readme/screenshots/v260/selection-dark-desktop.svg" width="600" alt="Three files selected by dragging across them, with the pinned action bar at the top, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/subfolder-dark-phone.svg" width="197" alt="Sub-folders inside a folder on a phone">
-</p>
-<p align="center"><sub>Sub-folders — the same size and shape as home folders, with their own colour and icon; New sub-folder, Upload file and Upload folder sit right under the search bar</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v201/selection-dark-desktop.svg" width="600" alt="Three files selected by dragging across them, with the pinned action bar at the top, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v201/selection-dark-phone.svg" width="197" alt="Three files selected with the pinned action bar at the top, on a phone">
+  <img src="assets/readme/screenshots/v260/selection-dark-phone.svg" width="197" alt="Three files selected with the pinned action bar at the top, on a phone">
 </p>
 <p align="center"><sub>Multi-select — drag across empty space to select many files at once (desktop); the action bar stays pinned at the top while you scroll</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/updates-dark-desktop.svg" width="600" alt="Settings › General › Updates with automatic updates, check interval and last checked, on a laptop">
+  <img src="assets/readme/screenshots/v260/updates-dark-desktop.svg" width="600" alt="Settings › General › Updates with automatic updates, check interval and last checked, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/updates-dark-phone.svg" width="197" alt="Settings › Updates with automatic updates on a phone">
+  <img src="assets/readme/screenshots/v260/updates-dark-phone.svg" width="197" alt="Settings › Updates with automatic updates on a phone">
 </p>
-<p align="center"><sub>Automatic updates — checks by itself, installs by itself on desktop</sub></p>
+<p align="center"><sub>Automatic updates — checks by itself; desktop installs by itself, phones ask first</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/update-popup-dark-phone.svg" width="197" alt="Update pop-up on a phone, dark">
+  <img src="assets/readme/screenshots/v260/update-popup-dark-phone.svg" width="197" alt="Update pop-up on a phone with Cancel and Update, dark">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/update-popup-light-phone.svg" width="197" alt="Update pop-up on a phone, light">
+  <img src="assets/readme/screenshots/v260/update-popup-light-phone.svg" width="197" alt="Update pop-up on a phone with Cancel and Update, light">
 </p>
-<p align="center"><sub>Update pop-up on phones — what's new, with Update and Dismiss; desktop still updates itself</sub></p>
+<p align="center"><sub>Update pop-up on phones — what's new, with Cancel and Update; nothing downloads until you tap Update, and desktop still updates itself</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v201/favorites-dark-desktop.svg" width="600" alt="Starred files in the Favorites view, on a laptop">
+  <img src="assets/readme/screenshots/v260/favorites-dark-desktop.svg" width="600" alt="Starred files in the Favorites view, on a laptop">
   &nbsp;
-  <img src="assets/readme/screenshots/v201/favorites-dark-phone.svg" width="197" alt="Starred files in the Favorites view, on a phone">
+  <img src="assets/readme/screenshots/v260/favorites-dark-phone.svg" width="197" alt="Starred files in the Favorites view, on a phone">
 </p>
 <p align="center"><sub>Favorites — star anything, find it on Home</sub></p>
 
@@ -177,11 +186,11 @@ Everything below is built into the app — free, for every user.
         <li>Create, rename and delete folders</li>
         <li>Give each folder its own colour and icon</li>
         <li>Sub-folders inside any folder — the same size and shape as home folders (folder icon on the side, name and file count below, three-dot menu beside), with their own colour and icon, in grid and list views</li>
-        <li>Create a sub-folder inside any folder — the New sub-folder button sits right inside the folder view, on every platform; Back and Forward buttons, Backspace to go back (desktop)</li>
-        <li>New sub-folder, Upload file and Upload folder sit right under the search bar inside every folder — no more scrolling to the bottom</li>
+        <li>Create a sub-folder inside any folder — the New sub-folder button sits right inside the folder view, on every platform; the top-bar Back and Forward buttons work reliably, sub-folders included, and Backspace goes back (desktop)</li>
+        <li>Inside every folder and sub-folder, all upload options are right there — New sub-folder, Upload File, Upload Folder and Remote upload (URL), on desktop and on phones; on iPhone there is Upload from Photos too, to pick photos and videos straight from your Photos library</li>
         <li>Upload file lets you pick many files at once; Upload Folder always uploads the folder as a folder, keeping its sub-folders — never as a ZIP file</li>
         <li>Drag across empty space to select many files at once (desktop); folder and file names can't be selected or copied by dragging — text selects only while renaming</li>
-        <li>Two-finger swipe on a trackpad, or a sideways mouse wheel, goes back and forward between folders (desktop)</li>
+        <li>Two-finger swipe on a trackpad, or a sideways mouse wheel, goes back and forward between folders — reliably, every time (desktop)</li>
         <li>Right-click opens only Nexa's own menus — the browser's menu is gone</li>
         <li>Star files and folders — they show in Favorites on Home</li>
         <li>Smart folders: Photos, Videos and Documents, built on their own</li>
@@ -234,7 +243,8 @@ Everything below is built into the app — free, for every user.
         <li>Instant blurred preview, then a sharp thumbnail</li>
         <li>Images, videos and the first page of PDFs</li>
         <li>Video thumbnails for MP4 and more, on every platform</li>
-        <li>PDF and high-resolution photo thumbnails work on phones too</li>
+        <li>PDF thumbnails work on phones too — big scanned PDFs included; if one is slow, it retries instead of staying a plain PDF icon</li>
+        <li>High-resolution photo thumbnails work on phones too</li>
         <li>PixelLab (.plp) project previews — the preview inside the project file</li>
         <li>APK app icons as thumbnails</li>
         <li>Photoshop PSD and Illustrator AI previews</li>
@@ -338,9 +348,9 @@ Everything below is built into the app — free, for every user.
       <ul>
         <li>Checks for updates by itself, every 1, 6, 12 or 24 hours — your choice in Settings</li>
         <li>Desktop: installs a new version by itself and restarts</li>
-        <li>Android: downloads the update in the background, one tap installs it</li>
-        <li>iPhone: the update pop-up opens SideStore</li>
-        <li>Android and iPhone: the update prompt is a pop-up with what's new, an Update button and download progress — not a bar at the top</li>
+        <li>Android: an update pop-up with Cancel and Update — nothing downloads until you tap Update; then it downloads and one tap installs it</li>
+        <li>iPhone: the update pop-up (Cancel and Update) opens SideStore</li>
+        <li>Android and iPhone: the update prompt is a pop-up with what's new and download progress after you tap Update — not a bar at the top, and never a download you didn't ask for</li>
         <li>“What’s New” shows the real release notes</li>
       </ul>
     </td>
@@ -364,7 +374,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>Three glass styles — Aurora Frost (default), Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Theme, with the same layout on desktop and phone. Desktop has a slim icon rail — logo and main sections only, no duplicate profile icon at the bottom; your profile lives at the top right — and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>Four design styles — Nexa Solid (default; flat solid brand colours, no gradients, no glass), Aurora Frost, Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Themes › Design style, with the same layout on desktop and phone. Desktop has a slim icon rail — logo and main sections only, no duplicate profile icon at the bottom; your profile lives at the top right — and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
@@ -391,6 +401,7 @@ The interface comes in **18 languages**. Pick one in *Settings › General › L
 <li>Video transcoding, quality levels and casting</li>
 <li>WebDAV sub-folders</li>
 <li>Folder Sync runs only while the app is open</li>
+<li>Sharing from the iPhone Photos app into Nexa — use Upload from Photos inside Nexa instead</li>
 </ul>
 </details>
 
@@ -540,12 +551,13 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 | Library, collections, tags | ✓ | ✓ | ✓ | ✓ | ✓ |
 | File encryption | ✓ | ✓ | ✓ | ✓ | ✓ |
 | QR and phone sign-in, 2FA | ✓ | ✓ | ✓ | ✓ | ✓ |
-| In-app updates | ✓ <sub>installs by itself</sub> | ✓ <sub>installs by itself</sub> | ✓ <sub>AppImage</sub> | ✓ <sub>one tap installs</sub> | ✓ <sub>update pop-up; installs via SideStore</sub> |
+| In-app updates | ✓ <sub>installs by itself</sub> | ✓ <sub>installs by itself</sub> | ✓ <sub>AppImage</sub> | ✓ <sub>pop-up; tap Update to download</sub> | ✓ <sub>pop-up; installs via SideStore</sub> |
 | Folder Sync, keeps sub-folders | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Internet share links, REST API, WebDAV | ✓ | ✓ | ✓ | ✓ | ✓ <sub>while open</sub> |
 | Tray icon and desktop notifications | ✓ | ✓ | ✓ | — | — |
 | Password-locked folders | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Share-sheet upload, background transfers | — | — | — | ✓ | — |
+| Upload from Photos library | — | — | — | — | ✓ |
 | Screen-capture block | — | — | — | ✓ | — |
 | Apple Silicon and Intel builds | — | ✓ | — | — | — |
 
