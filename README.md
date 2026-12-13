@@ -24,11 +24,11 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v260/nexa-solid-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in Nexa Solid, the default design, dark">
+  <img src="assets/readme/screenshots/v300/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Nexa Telegram theme, dark, with the slim side bar">
   &nbsp;
-  <img src="assets/readme/screenshots/v260/nexa-solid-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in Nexa Solid, the default design, dark">
+  <img src="assets/readme/screenshots/v300/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Nexa Telegram theme, dark">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — Nexa Solid, the default design</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Nexa Telegram theme (new default in v3.0.0)</sub></p>
 
 <br>
 
@@ -55,122 +55,24 @@
 
 ## Screenshots
 
-One layout on every screen, in dark and light — with four design styles to choose from.
+A few real screens — the new Nexa Telegram theme in dark and light, multiple accounts, and the phone upload list. The older themes are still there in Settings if you prefer them.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v260/home-rail-light-desktop.svg" width="600" alt="All folders home in the light theme on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/home-rail-light-phone.svg" width="197" alt="All folders home in the light theme on a phone">
+  <img src="assets/readme/screenshots/v300/home-light-desktop.svg" width="600" alt="All folders home in the Nexa Telegram theme, light, on a laptop with the slim side bar">
 </p>
-<p align="center"><sub>A · Aurora Frost — light</sub></p>
+<p align="center"><sub>Desktop — Nexa Telegram theme, light · slim side bar</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v260/customize-crystal-dark-desktop.svg" width="600" alt="Customize folder panel with colours and icons, Crystal Edge glass, dark, on a laptop">
+  <img src="assets/readme/screenshots/v300/accounts-dark-desktop.svg" width="600" alt="Profile menu on a laptop showing several Telegram accounts with Add account">
   &nbsp;
-  <img src="assets/readme/screenshots/v260/customize-crystal-dark-phone.svg" width="197" alt="Customize folder sheet on a phone, Crystal Edge glass, dark">
+  <img src="assets/readme/screenshots/v300/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
 </p>
-<p align="center"><sub>B · Crystal Edge — give every folder its own colour and icon</sub></p>
+<p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v260/customize-liquid-light-desktop.svg" width="600" alt="Customize folder panel, Liquid Glass, light, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/customize-liquid-light-phone.svg" width="197" alt="Customize folder sheet on a phone, Liquid Glass, light">
+  <img src="assets/readme/screenshots/v300/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
 </p>
-<p align="center"><sub>C · Liquid Glass — light</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/nexa-solid-dark-desktop.svg" width="600" alt="All folders home in Nexa Solid — flat solid brand colours, no gradients, dark, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/nexa-solid-dark-phone.svg" width="197" alt="All folders home in Nexa Solid, dark, on a phone">
-</p>
-<p align="center">
-  <img src="assets/readme/screenshots/v260/nexa-solid-light-desktop.svg" width="600" alt="All folders home in Nexa Solid — flat solid brand colours, no gradients, light, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/nexa-solid-light-phone.svg" width="197" alt="All folders home in Nexa Solid, light, on a phone">
-</p>
-<p align="center"><sub>D · Nexa Solid (default) — flat solid brand colours, no gradients, no glass</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/design-style-dark-desktop.svg" width="600" alt="Settings › Themes › Design style with the four design styles, dark, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/design-style-dark-phone.svg" width="197" alt="Design style choice in Settings on a phone, dark">
-</p>
-<p align="center">
-  <img src="assets/readme/screenshots/v260/design-style-light-desktop.svg" width="600" alt="Settings › Themes › Design style with the four design styles, light, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/design-style-light-phone.svg" width="197" alt="Design style choice in Settings on a phone, light">
-</p>
-<p align="center"><sub>Settings › Themes › Design style — pick Nexa Solid (default), Aurora Frost, Crystal Edge or Liquid Glass</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/thumbs-dark-desktop.svg" width="600" alt="Thumbnails for a big scanned PDF, an MP4 video, a PixelLab project and an APK file, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/thumbs-dark-phone.svg" width="197" alt="Thumbnails for a big scanned PDF, an MP4 video and a PixelLab project, on a phone">
-</p>
-<p align="center">
-  <img src="assets/readme/screenshots/v260/thumbs-light-desktop.svg" width="600" alt="Thumbnails for a big scanned PDF, an MP4 video, a PixelLab project and an APK file, light, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/thumbs-light-phone.svg" width="197" alt="Thumbnails for a big scanned PDF, an MP4 video and a PixelLab project, light, on a phone">
-</p>
-<p align="center"><sub>Thumbnails — PDF first pages (big scanned PDFs too, on phones as well), MP4 video frames, PixelLab (.plp) project previews and APK app icons</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/back-dark-phone.svg" width="197" alt="Inside a sub-folder on a phone, dark">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/back-light-phone.svg" width="197" alt="Inside a sub-folder on a phone, light">
-</p>
-<p align="center"><sub>Back on phones — one step to the parent folder, not straight Home</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/upload-folder-dark-desktop.svg" width="600" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/upload-folder-dark-phone.svg" width="197" alt="Inside a folder uploaded as a real folder, its sub-folders kept, on a phone">
-</p>
-<p align="center"><sub>Upload Folder — always a real folder, never a ZIP; sub-folders stay inside it</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/upload-options-dark-phone.svg" width="197" alt="Inside a folder on a phone — New sub-folder, Upload File, Upload Folder and Remote upload (URL) all shown, dark">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/upload-options-light-phone.svg" width="197" alt="Inside a folder on a phone — all upload options shown, light">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/upload-options-iphone-dark-phone.svg" width="197" alt="Inside a folder on iPhone — all upload options, plus Upload from Photos">
-</p>
-<p align="center"><sub>Inside any folder or sub-folder on phones, every upload option is there — New sub-folder, Upload File, Upload Folder and Remote upload (URL); on iPhone, Upload from Photos too</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/subfolder-dark-desktop.svg" width="600" alt="Sub-folders inside Saved Messages, the same size and shape as home folders, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/subfolder-dark-phone.svg" width="197" alt="Sub-folders inside a folder on a phone">
-</p>
-<p align="center"><sub>Sub-folders — the same size and shape as home folders, with their own colour and icon; every upload option sits right inside the folder view</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/selection-dark-desktop.svg" width="600" alt="Three files selected by dragging across them, with the pinned action bar at the top, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/selection-dark-phone.svg" width="197" alt="Three files selected with the pinned action bar at the top, on a phone">
-</p>
-<p align="center"><sub>Multi-select — drag across empty space to select many files at once (desktop); the action bar stays pinned at the top while you scroll</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/updates-dark-desktop.svg" width="600" alt="Settings › General › Updates with automatic updates, check interval and last checked, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/updates-dark-phone.svg" width="197" alt="Settings › Updates with automatic updates on a phone">
-</p>
-<p align="center"><sub>Automatic updates — checks by itself; desktop installs by itself, phones ask first</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/update-popup-dark-phone.svg" width="197" alt="Update pop-up on a phone with Cancel and Update, dark">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/update-popup-light-phone.svg" width="197" alt="Update pop-up on a phone with Cancel and Update, light">
-</p>
-<p align="center"><sub>Update pop-up on phones — what's new, with Cancel and Update; nothing downloads until you tap Update, and desktop still updates itself</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v260/favorites-dark-desktop.svg" width="600" alt="Starred files in the Favorites view, on a laptop">
-  &nbsp;
-  <img src="assets/readme/screenshots/v260/favorites-dark-phone.svg" width="197" alt="Starred files in the Favorites view, on a phone">
-</p>
-<p align="center"><sub>Favorites — star anything, find it on Home</sub></p>
+<p align="center"><sub>Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
 
 ## Features
 
@@ -184,7 +86,11 @@ Everything below is built into the app — free, for every user.
       <sub>All your folders on one home screen. Every channel is a folder.</sub>
       <ul>
         <li>Create, rename and delete folders</li>
-        <li>Give each folder its own colour and icon</li>
+        <li>Give each folder its own colour and icon — 28 colours, a custom colour picker with hex code, and 60 vector icons</li>
+        <li>Multiple Telegram accounts, with no limit — add, remove and switch accounts from the profile menu; each account signs in with its own API ID and API Hash</li>
+        <li>On phones the upload button opens a short list — New folder, Upload folder, Upload file — with a × to close; inside a folder there is New sub-folder too</li>
+        <li>Uploading from Home goes to Saved Messages; uploading inside a folder goes to that folder</li>
+        <li>Desktop navigation lives in a slim side bar</li>
         <li>Sub-folders inside any folder — the same size and shape as home folders (folder icon on the side, name and file count below, three-dot menu beside), with their own colour and icon, in grid and list views</li>
         <li>Create a sub-folder inside any folder — the New sub-folder button sits right inside the folder view, on every platform; the top-bar Back and Forward buttons work reliably, sub-folders included, and Backspace goes back (desktop)</li>
         <li>Inside every folder and sub-folder, all upload options are right there — New sub-folder, Upload File, Upload Folder and Remote upload (URL), on desktop and on phones; on iPhone there is Upload from Photos too, to pick photos and videos straight from your Photos library</li>
@@ -336,6 +242,7 @@ Everything below is built into the app — free, for every user.
         <li>Phone number with a full country picker</li>
         <li>Two-step verification (2FA) password</li>
         <li>Each user signs in with their own Telegram account</li>
+        <li>Add as many accounts as you like — no limit — and switch between them from the profile menu; each added account uses its own API ID and API Hash, entered by you</li>
         <li>Stays signed in until you log out</li>
       </ul>
     </td>
@@ -374,7 +281,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>Four design styles — Nexa Solid (default; flat solid brand colours, no gradients, no glass), Aurora Frost, Crystal Edge and Liquid Glass — each in dark and light, chosen in Settings › Themes › Design style, with the same layout on desktop and phone. Desktop has a slim icon rail — logo and main sections only, no duplicate profile icon at the bottom; your profile lives at the top right — and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>The Nexa Telegram theme is the new default in v3.0.0 — for fresh setups, and it also applies when you update; you can change it any time in Settings › Themes, where the older themes (Nexa Solid, Aurora Frost, Crystal Edge and Liquid Glass) are still available, each in dark and light. Desktop navigation sits in a slim side bar and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
@@ -424,7 +331,7 @@ Get it from the official website **[nexatgdrive.pages.dev](https://nexatgdrive.p
 2. Enter them in Nexa TG Drive.
 3. Scan the QR code with Telegram on your phone (*Settings → Devices → Link Desktop Device*), or sign in with your phone number.
 
-That’s it — your drive is ready.
+That’s it — your drive is ready. To add another account later, tap your profile photo and choose **Add account** — there is no limit, and each account uses its own API ID and API Hash.
 
 ## iPhone (iOS 15+)
 
@@ -566,6 +473,11 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 <details>
 <summary><b>Is it really free?</b></summary>
 <br>Yes. No ads, no paywall, no premium tier. Every feature is free for everyone.
+</details>
+
+<details>
+<summary><b>Can I use more than one Telegram account?</b></summary>
+<br>Yes — as many as you like, with no limit. Tap your profile photo to add, remove or switch accounts. Each account signs in with its own API ID and API Hash, which you enter yourself; nothing is built in.
 </details>
 
 <details>
