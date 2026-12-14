@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest"><img src="https://img.shields.io/github/v/release/mdrakibhossainkst/nexa-tg-drive?style=flat-square&label=Latest&color=3B6BFF&labelColor=060B1F" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20Android%20%C2%B7%20iPhone-3B6BFF?style=flat-square&labelColor=060B1F" alt="Windows, macOS, Linux, Android and iPhone">
-  <img src="https://img.shields.io/badge/Ads-None-3B6BFF?style=flat-square&labelColor=060B1F" alt="No ads">
-  <a href="https://nexatgdrive.pages.dev/"><img src="https://img.shields.io/badge/Website-nexatgdrive.pages.dev-3B6BFF?style=flat-square&labelColor=060B1F" alt="Website"></a>
+  <a href="https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest"><img src="https://img.shields.io/github/v/release/mdrakibhossainkst/nexa-tg-drive?style=flat-square&label=Latest&color=2F6BFF&labelColor=0A1226" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20Android%20%C2%B7%20iPhone-2F6BFF?style=flat-square&labelColor=0A1226" alt="Windows, macOS, Linux, Android and iPhone">
+  <img src="https://img.shields.io/badge/Ads-None-2F6BFF?style=flat-square&labelColor=0A1226" alt="No ads">
+  <a href="https://nexatgdrive.pages.dev/"><img src="https://img.shields.io/badge/Website-nexatgdrive.pages.dev-2F6BFF?style=flat-square&labelColor=0A1226" alt="Website"></a>
 </p>
 
 <p align="center">
@@ -24,11 +24,11 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v300/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Nexa Telegram theme, dark, with the slim side bar">
+  <img src="assets/readme/screenshots/v310/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the new design, dark, with the slim floating side rail">
   &nbsp;
-  <img src="assets/readme/screenshots/v300/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Nexa Telegram theme, dark">
+  <img src="assets/readme/screenshots/v310/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the new design, dark, with the floating capsule bottom bar">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Nexa Telegram theme (new default in v3.0.0)</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the new design in dark, with the new Nexa logo</sub></p>
 
 <br>
 
@@ -55,24 +55,24 @@
 
 ## Screenshots
 
-A few real screens — the new Nexa Telegram theme in dark and light, multiple accounts, and the phone upload list. The older themes are still there in Settings if you prefer them.
+A few real screens — the new design in dark and light, the colour themes, multiple accounts, and the phone upload list.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v300/home-light-desktop.svg" width="600" alt="All folders home in the Nexa Telegram theme, light, on a laptop with the slim side bar">
+  <img src="assets/readme/screenshots/v310/home-light-desktop.svg" width="600" alt="All folders home in the new design, light, on a laptop with the slim floating side rail">
 </p>
-<p align="center"><sub>Desktop — Nexa Telegram theme, light · slim side bar</sub></p>
+<p align="center"><sub>Desktop — the new design, light · slim floating side rail</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v300/accounts-dark-desktop.svg" width="600" alt="Profile menu on a laptop showing several Telegram accounts with Add account">
+  <img src="assets/readme/screenshots/v310/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
+</p>
+<p align="center"><sub>Six colour themes in Settings › Themes — Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose, each in dark and light</sub></p>
+
+<p align="center">
+  <img src="assets/readme/screenshots/v310/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
   &nbsp;
-  <img src="assets/readme/screenshots/v300/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
+  <img src="assets/readme/screenshots/v310/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
 </p>
-<p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit</sub></p>
-
-<p align="center">
-  <img src="assets/readme/screenshots/v300/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
-</p>
-<p align="center"><sub>Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
+<p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit &nbsp;·&nbsp; Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
 
 ## Features
 
@@ -90,7 +90,7 @@ Everything below is built into the app — free, for every user.
         <li>Multiple Telegram accounts, with no limit — add, remove and switch accounts from the profile menu; each account signs in with its own API ID and API Hash</li>
         <li>On phones the upload button opens a short list — New folder, Upload folder, Upload file — with a × to close; inside a folder there is New sub-folder too</li>
         <li>Uploading from Home goes to Saved Messages; uploading inside a folder goes to that folder</li>
-        <li>Desktop navigation lives in a slim side bar</li>
+        <li>Desktop navigation lives in a slim floating side rail; on phones it is a floating capsule bottom bar</li>
         <li>Sub-folders inside any folder — the same size and shape as home folders (folder icon on the side, name and file count below, three-dot menu beside), with their own colour and icon, in grid and list views</li>
         <li>Create a sub-folder inside any folder — the New sub-folder button sits right inside the folder view, on every platform; the top-bar Back and Forward buttons work reliably, sub-folders included, and Backspace goes back (desktop)</li>
         <li>Inside every folder and sub-folder, all upload options are right there — New sub-folder, Upload File, Upload Folder and Remote upload (URL), on desktop and on phones; on iPhone there is Upload from Photos too, to pick photos and videos straight from your Photos library</li>
@@ -281,7 +281,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>The Nexa Telegram theme is the new default in v3.0.0 — for fresh setups, and it also applies when you update; you can change it any time in Settings › Themes, where the older themes (Nexa Solid, Aurora Frost, Crystal Edge and Liquid Glass) are still available, each in dark and light. Desktop navigation sits in a slim side bar and the folders live on the Home grid; on phones the folders are on the Home grid with a bottom tab bar. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>One clean new design in the colours of the new Nexa logo — dark and light, slim and light, with smooth animated section changes. In Settings › Themes there are six colour themes to choose from (Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose), each in dark and light, and you can still build your own custom theme. Desktop navigation sits in a slim floating side rail and the folders live on the Home grid; on phones the folders are on the Home grid with a floating capsule bottom bar (Drive, Favorites, Recent, Settings). Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
