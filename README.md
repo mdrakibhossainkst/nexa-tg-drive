@@ -533,11 +533,26 @@ Nexa TG Drive is free, with no ads — and it always will be. If it helps you, a
 
 Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md).
 
+
+## More from Nexa
+
+<table align="center">
+  <tr>
+    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="220"><a href="https://nexatube.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="64" alt="NexaTube logo"></a><br><b><a href="https://nexatube.pages.dev/">NexaTube</a></b><br><sub>YouTube &amp; YouTube Music, with no ads</sub></td>
+    <td align="center" width="220"><a href="https://nexakeyboard.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/nexa-keyboard-mark.png" width="64" alt="Nexa Keyboard logo"></a><br><b><a href="https://nexakeyboard.pages.dev/">Nexa Keyboard</a></b><br><sub>Type Bangla and English, beautifully</sub></td>
+  </tr>
+</table>
+
 <br>
 
-<p align="center">
-  <img src="assets/readme/nexa-icon.svg" width="64" alt="Nexa TG Drive icon"><br>
-  <b>Nexa TG Drive</b><br>
-  <sub>Developed by Md. Rakib Hossain</sub><br>
-  <sub>© 2026 Md. Rakib Hossain · All rights reserved · <a href="LICENSE">License</a> · <a href="https://nexatgdrive.pages.dev/">Website</a></sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/nexa-icon.svg" width="88" alt="Nexa TG Drive logo"><br><b>Nexa TG Drive</b></td>
+    <td align="center" width="220"><img src="assets/developer.png" width="80" alt="Md. Rakib Hossain"><br><sub>Developed by</sub><br><b>Md. Rakib Hossain</b></td>
+  </tr>
+</table>
+
+<p align="center"><sub>© 2026 Md. Rakib Hossain. All rights reserved. · <a href="LICENSE">License</a> · <a href="https://nexatgdrive.pages.dev/">Website</a></sub></p>
