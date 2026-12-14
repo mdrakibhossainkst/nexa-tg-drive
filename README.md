@@ -24,11 +24,11 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v311/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the new design, dark, with the slim floating side rail">
+  <img src="assets/readme/screenshots/v320/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Aurora Glass design, dark, with the slim floating side rail and Grid/List view toggle">
   &nbsp;
-  <img src="assets/readme/screenshots/v311/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the new design, dark, with the floating capsule bottom bar">
+  <img src="assets/readme/screenshots/v320/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Aurora Glass design, dark, with the slim floating capsule bottom bar">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the new design in dark, with the new Nexa logo</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Aurora Glass design in dark</sub></p>
 
 <br>
 
@@ -55,22 +55,22 @@
 
 ## Screenshots
 
-A few real screens — the new design in dark and light, the colour themes, multiple accounts, and the phone upload list.
+A few real screens — the Aurora Glass design in dark and light, Grid and List views, the colour themes, multiple accounts, and the phone upload list.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v311/home-light-desktop.svg" width="600" alt="All folders home in the new design, light, on a laptop with the slim floating side rail">
+  <img src="assets/readme/screenshots/v320/home-light-desktop.svg" width="600" alt="All folders home in the Aurora Glass design, light, on a laptop with the slim floating side rail">
 </p>
-<p align="center"><sub>Desktop — the new design, light · slim floating side rail</sub></p>
+<p align="center"><sub>Desktop — Aurora Glass, light · slim floating side rail</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v311/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
+  <img src="assets/readme/screenshots/v320/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
 </p>
 <p align="center"><sub>Six colour themes in Settings › Themes — Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose, each in dark and light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v311/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
+  <img src="assets/readme/screenshots/v320/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
   &nbsp;
-  <img src="assets/readme/screenshots/v311/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
+  <img src="assets/readme/screenshots/v320/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
 </p>
 <p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit &nbsp;·&nbsp; Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
 
@@ -281,7 +281,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>One clean new design in the colours of the new Nexa logo — dark and light, slim and light, with smooth animated section changes. In Settings › Themes there are six colour themes to choose from (Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose), each in dark and light, and you can still build your own custom theme. Desktop navigation sits in a slim floating side rail and the folders live on the Home grid; on phones the folders are on the Home grid with a floating capsule bottom bar (Drive, Favorites, Recent, Settings). Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>The Aurora Glass design in the colours of the Nexa logo — dark and light, slim and light, with smooth animated section changes. In Settings › Themes there are six colour themes to choose from (Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose), each in dark and light, and you can still build your own custom theme. Desktop navigation sits in a slim floating side rail and the folders live on the Home grid; on phones the folders are on the Home grid with a slim floating capsule bottom bar (Drive, Favorites, Recent, Settings) that never covers the last folders, and every screen can switch between Grid view and List view. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
