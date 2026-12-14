@@ -24,9 +24,9 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v310/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the new design, dark, with the slim floating side rail">
+  <img src="assets/readme/screenshots/v311/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the new design, dark, with the slim floating side rail">
   &nbsp;
-  <img src="assets/readme/screenshots/v310/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the new design, dark, with the floating capsule bottom bar">
+  <img src="assets/readme/screenshots/v311/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the new design, dark, with the floating capsule bottom bar">
 </p>
 <p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the new design in dark, with the new Nexa logo</sub></p>
 
@@ -58,19 +58,19 @@
 A few real screens — the new design in dark and light, the colour themes, multiple accounts, and the phone upload list.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v310/home-light-desktop.svg" width="600" alt="All folders home in the new design, light, on a laptop with the slim floating side rail">
+  <img src="assets/readme/screenshots/v311/home-light-desktop.svg" width="600" alt="All folders home in the new design, light, on a laptop with the slim floating side rail">
 </p>
 <p align="center"><sub>Desktop — the new design, light · slim floating side rail</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v310/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
+  <img src="assets/readme/screenshots/v311/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
 </p>
 <p align="center"><sub>Six colour themes in Settings › Themes — Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose, each in dark and light</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v310/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
+  <img src="assets/readme/screenshots/v311/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
   &nbsp;
-  <img src="assets/readme/screenshots/v310/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
+  <img src="assets/readme/screenshots/v311/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
 </p>
 <p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit &nbsp;·&nbsp; Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
 
