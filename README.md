@@ -24,15 +24,23 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v320/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Aurora Glass design, dark, with the slim floating side rail and Grid/List view toggle">
+  <img src="assets/readme/screenshots/v330/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Liquid Glass design, dark, with the slim floating side rail and Grid/List view toggle">
   &nbsp;
-  <img src="assets/readme/screenshots/v320/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Aurora Glass design, dark, with the slim floating capsule bottom bar">
+  <img src="assets/readme/screenshots/v330/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Liquid Glass design, dark, with the slim floating capsule bottom bar">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Aurora Glass design in dark</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Liquid Glass design in dark</sub></p>
 
 <br>
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
+
+## What's new in 3.3.0
+
+- **Liquid Glass design** — one design for the whole app, in dark and light, on every device. Pick dark, light or follow your system, and choose your button colour.
+- **Solid colour background** — one plain colour behind the glass, from the built-in colours or your own hex code.
+- **Your own background image** — choose an image and it shows behind the glass everywhere in the app; it stays on your device.
+- **Background blur** — soften your background design or image with the blur slider.
+- **Glass opacity** — set how clear the glass is: lower is darker smoked glass, higher is clearer.
 
 <table>
   <tr>
@@ -55,24 +63,24 @@
 
 ## Screenshots
 
-A few real screens — the Aurora Glass design in dark and light, Grid and List views, the colour themes, multiple accounts, and the phone upload list.
+A few real screens — the Liquid Glass design in dark and light, the Theme controls (solid colour, your own image, background blur and glass opacity), a solid colour background, and a blurred custom background.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v320/home-light-desktop.svg" width="600" alt="All folders home in the Aurora Glass design, light, on a laptop with the slim floating side rail">
+  <img src="assets/readme/screenshots/v330/home-light-desktop.svg" width="600" alt="All folders home in the Liquid Glass design, light, on a laptop with the slim floating side rail">
 </p>
-<p align="center"><sub>Desktop — Aurora Glass, light · slim floating side rail</sub></p>
+<p align="center"><sub>Desktop — Liquid Glass, light · slim floating side rail</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v320/themes-dark-desktop.svg" width="600" alt="Settings Themes on a laptop — six colour themes, each previewing dark and light">
+  <img src="assets/readme/screenshots/v330/theme-controls-dark-desktop.svg" width="600" alt="Settings Theme on a laptop — solid colour choices, choose your own image, background blur and glass opacity sliders">
 </p>
-<p align="center"><sub>Six colour themes in Settings › Themes — Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose, each in dark and light</sub></p>
+<p align="center"><sub>Settings › Theme — solid colour or your own image behind the glass, background blur, and glass opacity (lower is darker smoked glass, higher is clearer)</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v320/accounts-dark-phone.svg" width="197" alt="Profile menu on a phone showing several Telegram accounts with Add account">
+  <img src="assets/readme/screenshots/v330/solid-light-phone.svg" width="197" alt="All folders home on a phone with a solid colour background behind the glass, light">
   &nbsp;
-  <img src="assets/readme/screenshots/v320/upload-dark-phone.svg" width="197" alt="Upload list open on a phone — New folder, Upload folder, Upload file, with a × button to close">
+  <img src="assets/readme/screenshots/v330/blur-custom-phone.svg" width="197" alt="All folders home on a phone with a blurred custom background behind the glass, dark">
 </p>
-<p align="center"><sub>Multiple accounts — add, remove and switch from the profile menu, with no limit &nbsp;·&nbsp; Phone upload button — New folder, Upload folder, Upload file; tap × to close. Uploading from Home goes to Saved Messages; inside a folder it goes to that folder (with New sub-folder there too)</sub></p>
+<p align="center"><sub>Solid colour background, light &nbsp;·&nbsp; Your own background image with background blur, dark</sub></p>
 
 ## Features
 
@@ -281,7 +289,7 @@ Everything below is built into the app — free, for every user.
     <td colspan="2" valign="top">
       <img src="assets/readme/icons/themes.svg" width="36" alt=""><br>
       <b>Themes and layout</b><br>
-      <sub>The Aurora Glass design in the colours of the Nexa logo — dark and light, slim and light, with smooth animated section changes. In Settings › Themes there are six colour themes to choose from (Nexa Blue, Ocean Cyan, Royal Violet, Emerald, Sunset and Rose), each in dark and light, and you can still build your own custom theme. Desktop navigation sits in a slim floating side rail and the folders live on the Home grid; on phones the folders are on the Home grid with a slim floating capsule bottom bar (Drive, Favorites, Recent, Settings) that never covers the last folders, and every screen can switch between Grid view and List view. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
+      <sub>The Liquid Glass design — one design for the whole app, dark and light, slim and light, with smooth animated section changes. In Settings › Theme you pick dark, light or follow your system, your button colour and your background: a built-in background design, one solid colour (built-in colours or your own hex code), or your own image behind the glass everywhere in the app — your image stays on your device. Background blur softens your background design or image, and glass opacity sets how clear the glass is (lower is darker smoked glass, higher is clearer). Desktop navigation sits in a slim floating side rail and the folders live on the Home grid; on phones the folders are on the Home grid with a slim floating capsule bottom bar (Drive, Favorites, Recent, Settings) that never covers the last folders, and every screen can switch between Grid view and List view. Your profile photo at the top right is fully round on desktop and on phones, with a green dot while you are online — on phones the dot sits separate from the photo, never overlapping it. Tapping the profile photo opens the account menu, where you add, remove and switch accounts. Desktop shortcuts: Ctrl+F search, Ctrl+N new folder. Every dialog, menu and the sign-in card scales to fit the window or phone screen, so nothing is cut off.</sub>
     </td>
   </tr>
 </table>
