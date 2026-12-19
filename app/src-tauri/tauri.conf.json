@@ -1,0 +1,103 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "security": {
+      "csp": null
+    },
+    "windows": [
+      {
+        "backgroundColor": "#04122e",
+        "height": 800,
+        "minHeight": 600,
+        "minWidth": 900,
+        "title": "Nexa TG Drive",
+        "width": 1280
+      }
+    ]
+  },
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "bundle": {
+    "active": true,
+    "category": "Productivity",
+    "publisher": "Md. Rakib Hossain",
+    "copyright": "© 2026 Md. Rakib Hossain",
+    "homepage": "https://nexatgdrive.pages.dev/",
+    "createUpdaterArtifacts": true,
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "longDescription": "Nexa TG Drive turns your Telegram account into a personal cloud drive: Saved Messages as home, channels as folders, uploads, downloads, previews and transfers — with no ads.",
+    "shortDescription": "Your Telegram account as a drive.",
+    "targets": "all",
+    "macOS": {
+      "signingIdentity": "-",
+      "hardenedRuntime": false,
+      "dmg": {
+        "background": "dmg-background.png",
+        "windowSize": {
+          "width": 660,
+          "height": 420
+        },
+        "appPosition": {
+          "x": 170,
+          "y": 200
+        },
+        "applicationFolderPosition": {
+          "x": 490,
+          "y": 200
+        }
+      }
+    },
+    "iOS": {
+      "minimumSystemVersion": "15.0"
+    },
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "headerImage": "windows-installer/nsis-header.bmp",
+        "uninstallerHeaderImage": "windows-installer/nsis-header.bmp",
+        "sidebarImage": "windows-installer/nsis-sidebar.bmp",
+        "installerHooks": "windows/send-to-nexa-hooks.nsh"
+      },
+      "wix": {
+        "bannerPath": "windows-installer/wix-banner.bmp",
+        "dialogImagePath": "windows-installer/wix-dialog.bmp",
+        "fragmentPaths": [
+          "windows/send-to-nexa.wxs"
+        ],
+        "componentRefs": [
+          "NexaSendToNexa",
+          "NexaAutostart"
+        ]
+      }
+    }
+  },
+  "identifier": "com.nexa.tgdrive",
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/mdrakibhossainkst/nexa-tg-drive/releases/latest/download/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IERFNEE3MzhBQzE4MjJBRkEKUldUNktvTEJpbk5LM3NNSmcrNXI2RVZOemtnZE53ZFJuUTJBdUQya3JJV3V5c2R2eDlHcHd2U3gK"
+    },
+    "deep-link": {
+      "desktop": {
+        "schemes": [
+          "nexa-tg-drive"
+        ]
+      }
+    }
+  },
+  "productName": "Nexa TG Drive",
+  "version": "3.3.4"
+}

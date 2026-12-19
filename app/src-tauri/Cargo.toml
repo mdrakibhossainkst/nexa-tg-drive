@@ -1,0 +1,140 @@
+[package]
+name = "nexa-tg-drive"
+version = "3.3.4"
+description = "Nexa TG Drive — your Telegram account as a drive. Fresh build, no ads."
+authors = ["Md. Rakib Hossain"]
+edition = "2024"
+license-file = "../../LICENSE"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "nexa_tg_drive_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+webpki-roots = "1"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+libc = "0.2"
+zeroize = { version = "1", features = ["derive"] }
+rand = "0.8"
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+sevenz-rust2 = { version = "0.25", default-features = false, features = ["bzip2", "ppmd", "deflate"] }
+blake3 = { version = "1", features = ["pure"] }
+globset = { version = "0.4", default-features = false }
+percent-encoding = "2"
+sha2 = "0.10"
+bytes = "1"
+http-body-util = "0.1"
+http-body = "1"
+hyper-util = { version = "0.1", features = ["tokio"] }
+hyper = { version = "1", features = ["server", "http1"] }
+# tray-icon (v1.0 network/settings agent): desktop system tray; the tauri
+# crate only builds the tray on desktop targets.
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-updater = "2"
+# v3.0.0: system notification when the background check finds an update on
+# mobile (desktop already used it for transfer notifications; the dep was
+# desktop-only before, now every platform — see update_notify.rs).
+tauri-plugin-notification = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+grammers-client = "0.12"
+# serde: FileSession (file_session.rs) persists the session as JSON, so
+# the session types need Serialize/Deserialize. default-features off:
+# the default `sqlite-storage` feature pulls in libsql, whose
+# process-global SQLite init panics when our app DB (rusqlite) has
+# already initialized SQLite — the exact v0.1.12 Mac failure. With it
+# off, libsql is not compiled into the app at all.
+grammers-session = { version = "0.12", default-features = false, features = ["serde"] }
+# proxy (v1.0 network/settings agent): SOCKS5 support in the sender pool
+# (ConnectionParams::proxy_url). net.rs runs a local bridge for HTTP proxies.
+# iOS (v1.0.8): the `proxy` feature pulls hickory-resolver's system-config,
+# which calls SCDynamicStore* — macOS-only APIs that do not exist in the iOS
+# SDK, so the iOS app could not link (v1.0.7 + first v1.0.8 build). On iOS
+# grammers is built without `proxy` (see the target section below).
+grammers-mtsender = "0.12"
+rusqlite = { version = "0.32", features = ["bundled"] }
+keyring = "2"
+uuid = { version = "1", features = ["v4"] }
+# MD5 of small uploads (v0.1.20): the resumable upload loop builds the
+# InputFile itself, so it computes the whole-file MD5 grammers would have.
+md5 = "0.8"
+# QR login (v0.1.21): the tg://login?token= URL is base64url of the
+# token bytes from auth.exportLoginToken.
+base64 = "0.21"
+# Thumbnails (v0.1.22): small cached previews for downloaded images.
+# Only jpeg/png/webp decoders + the jpeg encoder; no system libraries.
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "tiff"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+# v1.0: zip a folder before upload (deflate only, pure-Rust backend).
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
+# v2.5.0 items 7 + 9: inflate one entry of a remote .plp / .apk (already in
+# the tree as zip's backend; direct use needs the crate itself).
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+# v1.0: local calendar day for the daily bandwidth counter + log stamps.
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+
+# Desktop only: one running instance (a second launch focuses the first)
+# and remembered window size/position.
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+rustls-platform-verifier = "0.7"
+notify = { version = "8", default-features = false, features = ["macos_fsevent"] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+# v1.0.13 (TRAY): start at login (`--hidden`) — Windows Run key, macOS
+# LaunchAgent, Linux XDG autostart. Used directly (not the Tauri plugin)
+# so the Windows / Linux command line quotes paths with spaces.
+auto-launch = "0.6"
+
+# Android only: wait for the JNI context before building the Telegram
+# client (see wait_android_jni_ready in telegram.rs).
+# Every platform except iOS: SOCKS5 proxy support in the sender pool
+# (ConnectionParams::proxy_url). net.rs runs a local bridge for HTTP proxies.
+[target.'cfg(not(target_os = "ios"))'.dependencies]
+grammers-mtsender = { version = "0.12", features = ["proxy"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.21"
+ndk-context = "0.1.1"
+
+# v1.0.13 (DRIVE): Nexa Drive on Windows — free drive letters and a
+# kill-on-close job object so the drive helper never outlives the app.
+# (Already in the dependency tree; no new crate.)
+[target.'cfg(windows)'.dependencies]
+# v1.0.14 (SYNC): + Win32_UI_Shell for SHFileOperationW (free up space →
+# Recycle Bin). Feature of the same crate; no new crate.
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_UI_Shell"] }
+# v1.0.13 (TRAY-ADDENDUM): mark start-at-login "disabled" in
+# Explorer\StartupApproved\Run when the user switches it off (installers
+# write the Run value). Already in the tree via auto-launch; no new crate.
+windows-registry = "0.6"
+# v1.0.14 (SECURITY): Windows Hello prompt for app lock / quick unlock
+# (Windows.Security.Credentials.UI.UserConsentVerifier over the app
+# window). Both already in the tree via tauri/wry/webview2-com; no new crate.
+windows = { version = "0.62", features = ["Security_Credentials_UI", "Foundation", "Win32_Foundation", "Win32_System_WinRT"] }
+windows-future = "0.3"
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+# NOTE: never set `panic = "abort"` here. With abort, any single panic —
+# including one inside a dependency such as grammers' session storage —
+# kills the whole app instantly (and, if it happens at startup, the app
+# can never open again). With the default unwind behaviour a panic in a
+# command becomes an error the UI can show instead.
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
