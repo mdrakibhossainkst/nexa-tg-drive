@@ -47,7 +47,7 @@
     <td width="25%" valign="top"><img src="assets/readme/icons/drive.svg" width="40" alt=""><br><b>Unlimited space</b><br><sub>Files live in your own Telegram account.</sub></td>
     <td width="25%" valign="top"><img src="assets/readme/icons/security.svg" width="40" alt=""><br><b>Private by design</b><br><sub>Optional encryption. Keys never leave your device.</sub></td>
     <td width="25%" valign="top"><img src="assets/readme/icons/stream.svg" width="40" alt=""><br><b>Stream instantly</b><br><sub>Watch and listen without a full download.</sub></td>
-    <td width="25%" valign="top"><img src="assets/readme/icons/free.svg" width="40" alt=""><br><b>Free, no ads</b><br><sub>Every feature, for everyone. No paywall.</sub></td>
+    <td width="25%" valign="top"><img src="assets/readme/icons/free.svg" width="40" alt=""><br><b>Without ads</b><br><sub>Every feature, for everyone.</sub></td>
   </tr>
 </table>
 
@@ -84,7 +84,7 @@ A few real screens — the Liquid Glass design in dark and light, the Theme cont
 
 ## Features
 
-Everything below is built into the app — free, for every user.
+Everything below is built into the app — for every user.
 
 <table>
   <tr>
@@ -343,15 +343,15 @@ That’s it — your drive is ready. To add another account later, tap your prof
 
 ## iPhone (iOS 15+)
 
-Nexa TG Drive is not on the App Store, and the iPhone version is free. The release file is `Nexa.TG.Drive_<version>_iOS.ipa`. **Which way to install it depends on your iOS version** — find it in *Settings › General › About › iOS Version*.
+Nexa TG Drive is not on the App Store, and the iPhone version is installed directly. The release file is `Nexa.TG.Drive_<version>_iOS.ipa`. **Which way to install it depends on your iOS version** — find it in *Settings › General › About › iOS Version*.
 
 | Your iOS version | Best way | What it means |
 | :-- | :-- | :-- |
 | **15.0 – 16.6.1**, **16.7 RC (20H18)** or **17.0** | **[TrollStore](#a--trollstore)** | Installed once and it stays. No Apple ID, no 7-day refresh, no computer for updates. |
-| **16.7 – 16.7.x**, **17.0.1** or newer | **[SideStore](#b--sidestore)** | Best free way: pair once with a computer, then the phone re-signs Nexa every week by itself. |
+| **16.7 – 16.7.x**, **17.0.1** or newer | **[SideStore](#b--sidestore)** | Best way: pair once with a computer, then the phone re-signs Nexa every week by itself. |
 | any iOS 15+ | **[Sideloadly](#c--sideloadly)** | Simplest to understand, but you need the computer again every 7 days. |
 
-> On iOS versions newer than TrollStore’s, nothing free removes signing: an app signed with a free Apple ID stops opening after 7 days unless it is refreshed. SideStore does that refresh on the phone; Sideloadly does it from your computer. TrollStore only works on the versions above because Apple closed the gap it uses.
+> On iOS versions newer than TrollStore’s, nothing removes signing: an app signed with a personal Apple ID stops opening after 7 days unless it is refreshed. SideStore does that refresh on the phone; Sideloadly does it from your computer. TrollStore only works on the versions above because Apple closed the gap it uses.
 
 ### A · TrollStore
 
@@ -378,7 +378,7 @@ Betas have their own rows on ios.cfw.guide, and iPads with an A8 chip use TrollI
 
 ### B · SideStore
 
-Works on any iOS 15+, and is the best free way on iOS versions TrollStore doesn’t support. Every user signs the app with **their own free Apple ID** — no paid developer account needed.
+Works on any iOS 15+, and is the best way on iOS versions TrollStore doesn’t support. Every user signs the app with **their own personal Apple ID** — no paid developer account needed.
 
 <details open>
 <summary><b>One-time setup on a computer</b> (Windows, macOS or Linux)</summary>
@@ -415,7 +415,7 @@ Works on any iOS 15+, and is the best free way on iOS versions TrollStore doesn�
 <br>
 
 - **Updates:** a new version appears in SideStore under the Nexa source. Nexa also shows an update pop-up — tap **Update** to install it with SideStore.
-- **7-day refresh:** apps signed with a free Apple ID expire after 7 days. SideStore refreshes them on the phone over Wi-Fi while LocalDevVPN is connected. Open SideStore now and then to be sure.
+- **7-day refresh:** apps signed with a personal Apple ID expire after 7 days. SideStore refreshes them on the phone over Wi-Fi while LocalDevVPN is connected. Open SideStore now and then to be sure.
 - **Optional:** add a Shortcuts automation (for example, every day) that refreshes SideStore apps.
 
 </details>
@@ -450,7 +450,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 <summary><b>Limits to know</b></summary>
 <br>
 
-- With a free Apple ID (SideStore, Sideloadly) you can have **3 sideloaded apps** at once, and SideStore counts as one. TrollStore has no such limit.
+- With a personal Apple ID (SideStore, Sideloadly) you can have **3 sideloaded apps** at once, and SideStore counts as one. TrollStore has no such limit.
 - After a big iOS update or a reset, SideStore may need a **new pairing file**. Plug the phone into your computer and make one again with iloader.
 - When Apple changes something, SideStore can stop working for a while until it is updated. Check SideStore’s GitHub page when that happens.
 - Folder Sync, the tray icon and desktop notifications are desktop-only features.
@@ -479,8 +479,8 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 ## FAQ
 
 <details>
-<summary><b>Is it really free?</b></summary>
-<br>Yes. No ads, no paywall, no premium tier. Every feature is free for everyone.
+<summary><b>Are there ads?</b></summary>
+<br>No. Nexa TG Drive works without ads, and every feature is available to every user.
 </details>
 
 <details>
@@ -500,7 +500,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 
 <details>
 <summary><b>Why do I need an API ID and API Hash?</b></summary>
-<br>Telegram asks every app to identify itself. You create them once, for free, at my.telegram.org. They stay on your device.
+<br>Telegram asks every app to identify itself. You create them once at my.telegram.org. They stay on your device.
 </details>
 
 <details>
@@ -510,7 +510,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 
 <details>
 <summary><b>Why isn’t the iPhone app on the App Store?</b></summary>
-<br>Publishing there needs a paid Apple developer account. Instead, you install it for free — with TrollStore on iOS 15.0 – 16.6.1, 16.7 RC and 17.0, otherwise with SideStore or Sideloadly and your own Apple ID — see <a href="#iphone-ios-15">iPhone</a>.
+<br>Publishing there needs a paid Apple developer account. Instead, you install it directly — with TrollStore on iOS 15.0 – 16.6.1, 16.7 RC and 17.0, otherwise with SideStore or Sideloadly and your own Apple ID — see <a href="#iphone-ios-15">iPhone</a>.
 </details>
 
 <details>
@@ -520,7 +520,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 
 ## Support the developer
 
-Nexa TG Drive is free, with no ads — and it always will be. If it helps you, a small gift keeps it growing.
+Nexa TG Drive works without ads. If it helps you, a small gift keeps it growing.
 
 <table align="center">
   <tr>
