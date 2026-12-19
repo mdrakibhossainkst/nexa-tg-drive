@@ -545,19 +545,19 @@ Found a security issue? Please report it privately — see [SECURITY.md](SECURIT
 ## Nexa Software Hub
 
 <p align="center">
-  <a href="https://nexasoftwarehub.pages.dev/"><img src="assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br>
+  <a href="https://nexasoftwarehub.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/nexa-software-hub-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/nexa-software-hub-light.svg"><img src="assets/readme/nexa-software-hub-light.svg" width="104" alt="Nexa Software Hub logo"></picture></a><br>
   <b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b><br>
-  <sub>Making everyday work easier.</sub><br>
-  <sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub>
+  Making everyday work easier.<br>
+  <b><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></b>
 </p>
 
 <br>
 
 <table align="center">
   <tr>
-    <td align="center" width="220"><img src="assets/readme/nexa-icon.svg" width="88" alt="Nexa TG Drive logo"><br><b>Nexa TG Drive</b></td>
+    <td align="center" width="220"><a href="https://nexatgdrive.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/nexa-icon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/nexa-icon-light.svg"><img src="assets/readme/nexa-icon-light.svg" width="96" alt="Nexa TG Drive logo"></picture></a><br><b><a href="https://nexatgdrive.pages.dev/">Nexa TG Drive</a></b></td>
     <td align="center" width="220"><img src="assets/developer.png" width="80" alt="Md. Rakib Hossain"><br><sub>Developed by</sub><br><b>Md. Rakib Hossain</b></td>
   </tr>
 </table>
 
-<p align="center"><sub>© 2026 Md. Rakib Hossain. All rights reserved. · <a href="LICENSE">License</a> · <a href="https://nexatgdrive.pages.dev/">Website</a></sub></p>
+<p align="center">© 2026 Md. Rakib Hossain. All rights reserved. · <b><a href="LICENSE">License</a></b> · <b><a href="https://nexatgdrive.pages.dev/">Website</a></b></p>
