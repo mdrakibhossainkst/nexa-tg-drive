@@ -34,8 +34,9 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.3
+## What's new in 3.3.4
 
+- **Secret Folder lock on every device** — a Secret Folder is now recognised as locked on every device signed in to the same account, with no limit on the number of devices, and its password is asked every time you open it. The item count shown for folders on phones is fixed too.
 - **Secret Folder** — create one from the new-folder menu with a name and password. The password is asked every time you open it, leaving the folder locks it again, and its files are encrypted on your device, so Telegram only ever sees locked files with random names. The same account on another device opens it with the same password, and a recovery code is shown when you create it.
 - **Share links in the background (Android)** — turn on Settings › Sharing › Keep share links working in the background and your links keep opening while the app is in the background or the screen is off.
 - **Report a problem** — a clear option in the app and at the top of the [website](https://nexatgdrive.pages.dev/), with an optional screenshot.
@@ -63,7 +64,7 @@
 
 ## Screenshots
 
-A few real screens from 3.3.3 — the Liquid Glass design in light, creating a Secret Folder on a computer and on a phone, and keeping share links working in the background on Android.
+A few real screens from 3.3.4 — the Liquid Glass design in light, creating a Secret Folder on a computer and on a phone, and keeping share links working in the background on Android.
 
 <p align="center">
   <img src="assets/readme/screenshots/v333/home-light-desktop.svg" width="600" alt="All folders home in the Liquid Glass design, light, on a laptop with the slim floating side rail and New secret folder beside Create Folder">
