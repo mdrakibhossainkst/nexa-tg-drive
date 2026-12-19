@@ -542,17 +542,14 @@ Nexa TG Drive is free, with no ads — and it always will be. If it helps you, a
 Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md).
 
 
-## More from Nexa
+## Nexa Software Hub
 
-<table align="center">
-  <tr>
-    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="220"><a href="https://nexatube.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="64" alt="NexaTube logo"></a><br><b><a href="https://nexatube.pages.dev/">NexaTube</a></b><br><sub>YouTube &amp; YouTube Music, with no ads</sub></td>
-    <td align="center" width="220"><a href="https://nexakeyboard.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/nexa-keyboard-mark.png" width="64" alt="Nexa Keyboard logo"></a><br><b><a href="https://nexakeyboard.pages.dev/">Nexa Keyboard</a></b><br><sub>Type Bangla and English, beautifully</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://nexasoftwarehub.pages.dev/"><img src="assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br>
+  <b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b><br>
+  <sub>Making everyday work easier.</sub><br>
+  <sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub>
+</p>
 
 <br>
 
