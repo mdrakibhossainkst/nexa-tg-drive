@@ -24,23 +24,23 @@
 <br>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v330/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Liquid Glass design, dark, with the slim floating side rail and Grid/List view toggle">
+  <img src="assets/readme/screenshots/v333/home-dark-desktop.svg" width="600" alt="Nexa TG Drive on a laptop — All folders home in the Liquid Glass design, dark, with the slim floating side rail and Grid/List view toggle">
   &nbsp;
-  <img src="assets/readme/screenshots/v330/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Liquid Glass design, dark, with the slim floating capsule bottom bar">
+  <img src="assets/readme/screenshots/v333/home-dark-phone.svg" width="197" alt="Nexa TG Drive on a phone — All folders home in the Liquid Glass design, dark, with the slim floating capsule bottom bar">
 </p>
-<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Liquid Glass design in dark</sub></p>
+<p align="center"><sub>Desktop &nbsp;·&nbsp; Phone — the Liquid Glass design in dark, with New secret folder beside Create Folder</sub></p>
 
 <br>
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.0
+## What's new in 3.3.3
 
-- **Liquid Glass design** — one design for the whole app, in dark and light, on every device. Pick dark, light or follow your system, and choose your button colour.
-- **Solid colour background** — one plain colour behind the glass, from the built-in colours or your own hex code.
-- **Your own background image** — choose an image and it shows behind the glass everywhere in the app; it stays on your device.
-- **Background blur** — soften your background design or image with the blur slider.
-- **Glass opacity** — set how clear the glass is: lower is darker smoked glass, higher is clearer.
+- **Secret Folder** — create one from the new-folder menu with a name and password. The password is asked every time you open it, leaving the folder locks it again, and its files are encrypted on your device, so Telegram only ever sees locked files with random names. The same account on another device opens it with the same password, and a recovery code is shown when you create it.
+- **Share links in the background (Android)** — turn on Settings › Sharing › Keep share links working in the background and your links keep opening while the app is in the background or the screen is off.
+- **Report a problem** — a clear option in the app and at the top of the [website](https://nexatgdrive.pages.dev/), with an optional screenshot.
+- **iPhone fixes** — the page no longer shifts when you pull down, Upload from Photos lets you pick many photos at once and no longer gets stuck, and the header stays fixed below the status bar.
+- **Liquid Glass, dark and light** — one design for the whole app on every device: dark, light or follow your system, your button colour, a solid colour or your own image behind the glass, background blur and a glass opacity control.
 
 <table>
   <tr>
@@ -63,24 +63,24 @@
 
 ## Screenshots
 
-A few real screens — the Liquid Glass design in dark and light, the Theme controls (solid colour, your own image, background blur and glass opacity), a solid colour background, and a blurred custom background.
+A few real screens from 3.3.3 — the Liquid Glass design in light, creating a Secret Folder on a computer and on a phone, and keeping share links working in the background on Android.
 
 <p align="center">
-  <img src="assets/readme/screenshots/v330/home-light-desktop.svg" width="600" alt="All folders home in the Liquid Glass design, light, on a laptop with the slim floating side rail">
+  <img src="assets/readme/screenshots/v333/home-light-desktop.svg" width="600" alt="All folders home in the Liquid Glass design, light, on a laptop with the slim floating side rail and New secret folder beside Create Folder">
 </p>
 <p align="center"><sub>Desktop — Liquid Glass, light · slim floating side rail</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v330/theme-controls-dark-desktop.svg" width="600" alt="Settings Theme on a laptop — solid colour choices, choose your own image, background blur and glass opacity sliders">
+  <img src="assets/readme/screenshots/v333/secret-dark-desktop.svg" width="600" alt="Creating a Secret Folder on a laptop — folder name, Secret folder switch, folder password and repeat password">
 </p>
-<p align="center"><sub>Settings › Theme — solid colour or your own image behind the glass, background blur, and glass opacity (lower is darker smoked glass, higher is clearer)</sub></p>
+<p align="center"><sub>New secret folder — the password is asked every time you open it, and leaving the folder locks it again</sub></p>
 
 <p align="center">
-  <img src="assets/readme/screenshots/v330/solid-light-phone.svg" width="197" alt="All folders home on a phone with a solid colour background behind the glass, light">
+  <img src="assets/readme/screenshots/v333/secret-dark-phone.svg" width="197" alt="Phone menu with New folder, New secret folder, Upload folder and Upload file">
   &nbsp;
-  <img src="assets/readme/screenshots/v330/blur-custom-phone.svg" width="197" alt="All folders home on a phone with a blurred custom background behind the glass, dark">
+  <img src="assets/readme/screenshots/v333/sharing-dark-phone.svg" width="197" alt="Sharing settings on Android — keep share links working in the background, even with the screen off">
 </p>
-<p align="center"><sub>Solid colour background, light &nbsp;·&nbsp; Your own background image with background blur, dark</sub></p>
+<p align="center"><sub>Phone — New secret folder in the menu &nbsp;·&nbsp; Android — share links keep working in the background</sub></p>
 
 ## Features
 
