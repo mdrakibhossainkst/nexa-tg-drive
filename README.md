@@ -34,14 +34,15 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.4
+## What's new in 3.3.5
 
-- **Secret Folder lock on every device** — a Secret Folder is now recognised as locked on every device signed in to the same account, with no limit on the number of devices, and its password is asked every time you open it. The item count shown for folders on phones is fixed too.
-- **Secret Folder** — create one from the new-folder menu with a name and password. The password is asked every time you open it, leaving the folder locks it again, and its files are encrypted on your device, so Telegram only ever sees locked files with random names. The same account on another device opens it with the same password, and a recovery code is shown when you create it.
-- **Share links in the background (Android)** — turn on Settings › Sharing › Keep share links working in the background and your links keep opening while the app is in the background or the screen is off.
-- **Report a problem** — a clear option in the app and at the top of the [website](https://nexatgdrive.pages.dev/), with an optional screenshot.
-- **iPhone fixes** — the page no longer shifts when you pull down, Upload from Photos lets you pick many photos at once and no longer gets stuck, and the header stays fixed below the status bar.
-- **Liquid Glass, dark and light** — one design for the whole app on every device: dark, light or follow your system, your button colour, a solid colour or your own image behind the glass, background blur and a glass opacity control.
+- **New splash screen** — the app now opens with the Nexa TG Drive logo and the Nexa Software Hub logo together, with “A product of Nexa Software Hub”.
+- **New developer photo** — the developer photo inside the app is updated.
+- **Notifications with the app's own logo** — notifications now show the Nexa TG Drive logo.
+- **Android update notification** — updates are checked in the background and shown as a notification. Tap it, or open the app, to see the update pop-up, watch the download progress inside the app, and install directly when the download finishes.
+- **Secret Folder frosted dialogs** — Secret Folder dialogs now use a frosted-glass look.
+- **Direct fingerprint unlock** — the fingerprint prompt appears directly when you open a Secret Folder; cancelling it falls back to the password.
+- **Fast unlock** — after unlocking, you go straight into the Secret Folder, with no settings pop-up in between.
 
 <table>
   <tr>
@@ -556,7 +557,6 @@ Found a security issue? Please report it privately — see [SECURITY.md](SECURIT
 
 <table align="center">
   <tr>
-    <td align="center" width="220"><a href="https://nexatgdrive.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/nexa-icon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/nexa-icon-light.svg"><img src="assets/readme/nexa-icon-light.svg" width="96" alt="Nexa TG Drive logo"></picture></a><br><b><a href="https://nexatgdrive.pages.dev/">Nexa TG Drive</a></b></td>
     <td align="center" width="220"><img src="assets/developer.png" width="80" alt="Md. Rakib Hossain"><br><sub>Developed by</sub><br><b>Md. Rakib Hossain</b></td>
   </tr>
 </table>
