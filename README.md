@@ -34,15 +34,11 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.5
+## What's new in 3.3.6
 
-- **New splash screen** — the app now opens with the Nexa TG Drive logo and the Nexa Software Hub logo together, with “A product of Nexa Software Hub”.
-- **New developer photo** — the developer photo inside the app is updated.
-- **Notifications with the app's own logo** — notifications now show the Nexa TG Drive logo.
-- **Android update notification** — updates are checked in the background and shown as a notification. Tap it, or open the app, to see the update pop-up, watch the download progress inside the app, and install directly when the download finishes.
-- **Secret Folder frosted dialogs** — Secret Folder dialogs now use a frosted-glass look.
-- **Direct fingerprint unlock** — the fingerprint prompt appears directly when you open a Secret Folder; cancelling it falls back to the password.
-- **Fast unlock** — after unlocking, you go straight into the Secret Folder, with no settings pop-up in between.
+- **New splash screen** — the Nexa TG Drive logo in the centre, with the Nexa Software Hub logo, name and slogan “Making everyday work easier.” at the very bottom, with no box behind the branding.
+- **Dark and light follow your system** — the splash screen and the whole interface now match your device's dark/light setting automatically.
+- **Your choice in Settings** — Settings → Theme lets you pick System, Light or Dark yourself, and your choice is remembered.
 
 <table>
   <tr>
