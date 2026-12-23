@@ -34,11 +34,11 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.6
+## What's new in 3.3.7
 
-- **New splash screen** — the Nexa TG Drive logo in the centre, with the Nexa Software Hub logo, name and slogan “Making everyday work easier.” at the very bottom, with no box behind the branding.
-- **Dark and light follow your system** — the splash screen and the whole interface now match your device's dark/light setting automatically.
-- **Your choice in Settings** — Settings → Theme lets you pick System, Light or Dark yourself, and your choice is remembered.
+- **Report-fixed notification** — when a problem you reported is fixed, you get a notification on the same device, even without contact details. Tap it to see the details inside the app.
+- **Background running removed on Android** — share links now work while the app is open on your phone.
+- **Lower battery use** — background checks are reduced.
 
 <table>
   <tr>
@@ -61,7 +61,7 @@
 
 ## Screenshots
 
-A few real screens from 3.3.4 — the Liquid Glass design in light, creating a Secret Folder on a computer and on a phone, and keeping share links working in the background on Android.
+A few real screens — the Liquid Glass design in light, creating a Secret Folder on a computer and on a phone, and Sharing settings on Android.
 
 <p align="center">
   <img src="assets/readme/screenshots/v333/home-light-desktop.svg" width="600" alt="All folders home in the Liquid Glass design, light, on a laptop with the slim floating side rail and New secret folder beside Create Folder">
@@ -76,9 +76,9 @@ A few real screens from 3.3.4 — the Liquid Glass design in light, creating a S
 <p align="center">
   <img src="assets/readme/screenshots/v333/secret-dark-phone.svg" width="197" alt="Phone menu with New folder, New secret folder, Upload folder and Upload file">
   &nbsp;
-  <img src="assets/readme/screenshots/v333/sharing-dark-phone.svg" width="197" alt="Sharing settings on Android — keep share links working in the background, even with the screen off">
+  <img src="assets/readme/screenshots/v337/sharing-dark-phone.svg" width="197" alt="Sharing settings on Android — share links work while Nexa TG Drive is open">
 </p>
-<p align="center"><sub>Phone — New secret folder in the menu &nbsp;·&nbsp; Android — share links keep working in the background</sub></p>
+<p align="center"><sub>Phone — New secret folder in the menu &nbsp;·&nbsp; Android — Sharing settings, share links work while the app is open</sub></p>
 
 ## Features
 
