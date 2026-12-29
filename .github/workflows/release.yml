@@ -65,9 +65,7 @@ jobs:
           - platform: windows-latest
             args: ""
           - platform: macos-latest
-            args: "--target aarch64-apple-darwin"
-          - platform: macos-latest
-            args: "--target x86_64-apple-darwin"
+            args: "--target universal-apple-darwin"
           - platform: ubuntu-22.04
             args: ""
     runs-on: ${{ matrix.platform }}
@@ -107,9 +105,9 @@ jobs:
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Install x86_64 macOS target
-        if: contains(matrix.args, 'x86_64-apple-darwin')
-        run: rustup target add x86_64-apple-darwin
+      - name: Install macOS universal targets
+        if: contains(matrix.args, 'universal-apple-darwin')
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
 
       - name: Install Linux dependencies
         if: matrix.platform == 'ubuntu-22.04'
@@ -711,10 +709,7 @@ jobs:
               renamed=$((renamed + 1))
             fi
           done < /tmp/release-assets.txt
-          if [ "$renamed" -eq 0 ]; then
-            echo "No macOS assets found to rename; nothing to do."
-            exit 0
-          fi
+          echo "Renamed $renamed macOS assets (0 is normal for universal builds)"
 
           # Update latest.json: only the darwin-* URLs change
           # (aarch64 -> arm64, x86_64 -> Intel in the filenames); the
@@ -742,6 +737,22 @@ jobs:
               if new_url != info["url"]:
                   info["url"] = new_url
                   changed.append(platform)
+          # Universal macOS: one .app.tar.gz serves Intel + Apple Silicon.
+          # Older installed apps look up darwin-aarch64 / darwin-x86_64, so
+          # point both (and -app variants) at the universal entry.
+          plats = data.get("platforms", {})
+          uni = None
+          for k in ("darwin-universal", "darwin-universal-app"):
+              if isinstance(plats.get(k), dict) and "url" in plats[k]:
+                  uni = plats[k]; break
+          if uni is None:
+              for k, v in plats.items():
+                  if k.startswith("darwin") and isinstance(v, dict) and "universal" in v.get("url", ""):
+                      uni = v; break
+          if uni is not None:
+              for k in ("darwin-aarch64", "darwin-aarch64-app", "darwin-x86_64", "darwin-x86_64-app"):
+                  if plats.get(k) != uni:
+                      plats[k] = dict(uni); changed.append(k + "=universal")
           print("latest.json URLs updated for: " + ", ".join(changed) if changed else "latest.json URLs already point at renamed files")
           with open(path, "w") as f:
               json.dump(data, f, indent=2)
