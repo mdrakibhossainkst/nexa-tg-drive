@@ -34,11 +34,14 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.3.7
+## What's new in 3.4.0
 
-- **Report-fixed notification** — when a problem you reported is fixed, you get a notification on the same device, even without contact details. Tap it to see the details inside the app.
-- **Background running removed on Android** — share links now work while the app is open on your phone.
-- **Lower battery use** — background checks are reduced.
+- **Announcements** — announcements from Nexa Software Hub now reach you inside the app with a notification.
+- **Upload and download notifications** — the app icon shows beside the time while a transfer is running, on the lock screen and in the notification panel, with a progress bar, a success message at the end, and file counts when many files move together.
+- **One Mac download** — a single Universal .dmg for both Apple Silicon (M-series) and Intel Macs.
+- **Stronger protection** — a copy of the app with a changed package name or any other modification will not run. Only the original Nexa TG Drive works.
+- **App lock** — the app opens blurred and unlocks with your fingerprint or face where available, with a separate app password as backup.
+- **New opening splash**, and your API ID, API hash and sign-in stay saved securely on your device.
 
 <table>
   <tr>
@@ -324,8 +327,7 @@ Get it from the official website **[nexatgdrive.pages.dev](https://nexatgdrive.p
 
 | Platform | File |
 | :-- | :-- |
-| macOS — Apple Silicon | `…_arm64.dmg` |
-| macOS — Intel | `…_Intel.dmg` |
+| macOS — Apple Silicon + Intel (Universal) | `…_universal.dmg` |
 | Windows | `…_x64-setup.exe` |
 | Linux | `.AppImage` · `.deb` · `.rpm` |
 | Android | `…_android.apk` |
@@ -472,7 +474,7 @@ The simple fallback for any iOS 15+, from Windows or macOS.
 | Share-sheet upload, background transfers | — | — | — | ✓ | — |
 | Upload from Photos library | — | — | — | — | ✓ |
 | Screen-capture block | — | — | — | ✓ | — |
-| Apple Silicon and Intel builds | — | ✓ | — | — | — |
+| Mac Universal — Apple Silicon + Intel, one file | — | ✓ | — | — | — |
 
 ## FAQ
 
