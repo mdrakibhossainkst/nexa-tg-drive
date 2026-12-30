@@ -34,14 +34,12 @@
 
 **Nexa TG Drive** turns your own Telegram account into a personal cloud drive. Saved Messages and every channel are folders on one home screen, and your files stay in your account — on Windows, macOS, Linux, Android and iPhone.
 
-## What's new in 3.4.0
+## What's new in 3.4.1
 
-- **Announcements** — announcements from Nexa Software Hub now reach you inside the app with a notification.
-- **Upload and download notifications** — the app icon shows beside the time while a transfer is running, on the lock screen and in the notification panel, with a progress bar, a success message at the end, and file counts when many files move together.
-- **One Mac download** — a single Universal .dmg for both Apple Silicon (M-series) and Intel Macs.
-- **Stronger protection** — a copy of the app with a changed package name or any other modification will not run. Only the original Nexa TG Drive works.
-- **App lock** — the app opens blurred and unlocks with your fingerprint or face where available, with a separate app password as backup.
-- **New opening splash**, and your API ID, API hash and sign-in stay saved securely on your device.
+- **Secret Folder that survives reinstall** — a backup copy of each secret folder's lock record is also kept in your Saved Messages (it holds no password and no key), so your password or recovery code opens the folder on every device of your account, however many times you delete the app and sign in again.
+- **Files listed again after unlocking** — an empty-looking secret folder after a reinstall fills back in from Telegram.
+- **No corrupt-looking downloads** — a sealed file that cannot be decrypted yet is no longer left in your download folder.
+- **Smooth desktop splash** — one continuous gradient across the whole window.
 
 <table>
   <tr>
